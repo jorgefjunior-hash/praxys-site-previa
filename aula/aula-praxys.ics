@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Praxys//Aula 14 de outubro//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aula Praxys
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:aula-2026-10-14@praxys.med.br
+DTSTAMP:20261014T122959Z
+SEQUENCE:2
+DTSTART:20261014T230000Z
+DTEND:20261015T003000Z
+SUMMARY:Aula Praxys: 22 funcionários de IA no consultório (ao vivo)
+DESCRIPTION:Aula ao vivo e gratuita da Praxys\, online.\n\nLINK DA AULA: ht
+ tps://youtu.be/bwXlS2SrqAc\n\nAbra o link 5 minutos antes. Per
+ guntas pelo chat ao vivo. A gravação fica no mesmo link.\nhttps://www.pr
+ axys.med.br/aula/
+LOCATION:Online: https://youtu.be/bwXlS2SrqAc
+URL:https://youtu.be/bwXlS2SrqAc
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Aula Praxys começa em 30 minutos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

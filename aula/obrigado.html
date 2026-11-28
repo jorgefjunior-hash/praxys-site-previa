@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Pronto. Aula gravada · Praxys</title>
+  <meta name="robots" content="noindex,nofollow"/>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"/>
+  <link rel="stylesheet" href="../praxys-site.css?v=20260911"/>
+  <script src="../praxys-tracking.js?v=20261108" data-consent="1"></script>
+  <script>
+    /* Esta página só abre depois de um lead registrado: é a conversão. Vira "Lead" no Meta e evento no GA4. */
+    window.addEventListener("load", function(){ try{ praxysTrack("aula_lead", {lead:1}); }catch(_){} });
+    /* 15/10: qualificação. Só a opção 1 (médico com consultório/clínica) dispara "MedicoQualificado" no Pixel;
+       2 e 3 disparam "LeadForaDoPerfil" para o Tráfego EXCLUIR do remarketing de venda. */
+    window.addEventListener("load", function(){
+      try{
+        var p=new URLSearchParams(location.search).get('p'); if(!p){ try{ p=sessionStorage.getItem('praxys_perfil'); }catch(_){} }
+        if(typeof fbq!=='function') return;
+        if(p==='1'){ fbq('trackCustom','MedicoQualificado',{content_name:'aula_lead',perfil:'medico_consultorio'}); try{ gtag('event','medico_qualificado'); }catch(_){} }
+        else if(p==='2'||p==='3'){ fbq('trackCustom','LeadForaDoPerfil',{content_name:'aula_lead',perfil:(p==='2'?'medico_sem_consultorio':'nao_medico')}); }
+      }catch(_){}
+    });
+  </script>
+  <style>
+    html,body{background:var(--navy);color:#fff;}
+    .ok{min-height:100svh;display:flex;flex-direction:column;padding:26px 22px 40px;max-width:34rem;margin:0 auto;}
+    .top{display:flex;align-items:center;gap:10px;}
+    .top svg{width:26px;height:22px;color:#fff;}
+    .top .nome{font-weight:700;letter-spacing:.22em;font-size:.95rem;}
+    .selo{width:58px;height:58px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;margin:40px 0 18px;}
+    .selo svg{width:28px;height:28px;color:#fff;}
+    h1{font-family:var(--sans);font-weight:800;font-size:2rem;line-height:1.08;letter-spacing:-.02em;margin:0;}
+    .p{font-size:1rem;line-height:1.55;opacity:.88;margin:16px 0 0;}
+    .p b{font-weight:600;}
+    .quando{margin:26px 0 8px;font-weight:800;font-size:1.3rem;}
+    .link-aula{display:block;margin-top:12px;padding:16px;border-radius:10px;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:1.15rem;text-align:center;text-decoration:none;word-break:break-all;}
+    .cal{display:grid;gap:10px;margin-top:14px;}
+    .cal .btn{justify-content:center;padding:16px;font-size:1rem;}
+    .cal .btn svg{width:18px;height:18px;}
+    .zap{margin-top:28px;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;}
+    .zap p{margin:0 0 12px;font-size:.92rem;line-height:1.5;opacity:.88;}
+    .zap .btn{width:100%;justify-content:center;box-sizing:border-box;}
+    .agenda-topo{margin-top:22px;padding:18px;border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid var(--teal);}
+    .agenda-topo .gl{font-family:var(--sans);font-weight:800;font-size:1.3rem;line-height:1.25;margin:0 0 4px;}
+    .agenda-topo .gs{font-size:.92rem;opacity:.8;margin:0 0 14px;line-height:1.45;}
+    .agenda-topo .cal{margin-top:0;}
+    .agenda-topo .cal .btn{font-size:1.08rem;padding:18px;font-weight:700;}
+    .fim{margin-top:auto;padding-top:34px;font-size:.82rem;line-height:1.6;opacity:.66;}
+    .assistir{display:flex;justify-content:center;margin-top:18px;padding:17px;font-size:1.08rem;font-weight:700;}
+    .dentro{margin-top:30px;padding:18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);}
+    .dentro h2{font-family:var(--sans);font-weight:800;font-size:1.2rem;margin:0 0 6px;}
+    .dentro p{margin:0 0 14px;font-size:.92rem;line-height:1.5;opacity:.85;}
+    .dentro .btn{display:flex;width:100%;justify-content:center;box-sizing:border-box;margin-top:10px;}
+  </style>
+</head>
+<body>
+<div class="ok">
+  <div class="top">
+    <svg viewBox="6 13 73 61" aria-hidden="true"><path d="M 8 66 L 34 66 L 64 30" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="miter"/><polygon points="76.8,14.6 72.5,37 55.5,23" fill="currentColor"/></svg>
+    <span class="nome">PRAXYS</span>
+  </div>
+
+  <div class="selo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+
+  <h1>Pronto<span id="nome"></span>!</h1>
+  <p class="p" id="como">O link da aula gravada (online) chega no seu <b>e-mail</b> e no <b>WhatsApp</b> em instantes.</p>
+
+  <div class="zap" id="zap" hidden>
+    <p id="zap-txt"><b>Último passo:</b> toque abaixo e envie a mensagem que já vai escrita. A resposta chega no seu WhatsApp com o link da aula gravada.</p>
+    <a class="btn btn-primary" id="wa" target="_blank" rel="noopener" data-track="aula_obrigado_link_whatsapp" href="https://wa.me/5521999426534?text=Quero%20o%20link%20da%20aula%20gravada">Abrir WhatsApp</a>
+  </div>
+
+  <p class="p" style="font-size:.92rem;opacity:.8">Não quer esperar? Ela já está aqui:</p>
+  <a class="btn btn-white assistir" href="https://youtu.be/bwXlS2SrqAc" target="_blank" rel="noopener" data-track="aula_obrigado_assistir">Assistir à aula gravada (versão editada, 22 min)</a>
+
+  <div class="agenda-topo" id="fora" hidden style="border-color:rgba(255,255,255,.35)">
+    <p class="gs" style="margin:0;opacity:.9">Obrigado pelo interesse! Esta aula foi pensada para quem atende em consultório ou clínica própria, mas o conteúdo é seu do mesmo jeito: o botão está logo acima.</p>
+  </div>
+
+  <div class="dentro">
+    <h2>Quer ver o sistema por dentro?</h2>
+    <p>Os 22 funcionários de IA do Praxys Assistant, no consultório de verdade.</p>
+    <a class="btn btn-white" href="../assistant/?utm_source=aula&amp;utm_medium=obrigado&amp;utm_campaign=aula_gravada" data-track="aula_obrigado_assistant">Conhecer o Praxys Assistant</a>
+    <a class="btn btn-outline" style="border-color:#fff;color:#fff" target="_blank" rel="noopener" data-track="aula_obrigado_demo" href="https://wa.me/5521999426534?text=Ol%C3%A1!%20Vi%20a%20aula%20gravada%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20(site%2Faula-obrigado)">Agendar demonstração no WhatsApp</a>
+  </div>
+
+  <p class="fim">
+    Você recebe o link da aula gravada. Só isso.
+    Sem grupo, sem comunidade, sem lista depois.<br><br>
+    Jorge Ferreira · fundador da Praxys · médico, usa o sistema no próprio consultório<br>
+    Praxys · Ensino · Prática · Cuidado
+  </p>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), c=q.get('c')||'whatsapp';
+  var temZap=c.indexOf('whatsapp')>=0, temMail=c.indexOf('email')>=0;
+  var como=document.getElementById('como');
+  if(temMail && !temZap){ como.innerHTML='O link da aula gravada (online) chega no seu <b>e-mail</b> em instantes. Se não aparecer, olhe o spam.'; }
+  if(temZap){
+    // quem escolheu WhatsApp precisa MANDAR a mensagem: é o toque dela que abre a conversa (e não custa nada)
+    document.getElementById('zap').hidden=false;
+    como.innerHTML = temMail
+      ? 'O link da aula gravada (online) chega no seu <b>e-mail</b> e no <b>WhatsApp</b> em instantes.'
+      : 'O link da aula gravada (online) chega no seu <b>WhatsApp</b> em instantes.';
+  }
+  try{ var n=sessionStorage.getItem('praxys_nome'); if(n){ document.getElementById('nome').textContent=', '+n.split(' ')[0]; } }catch(_){}
+  try{ var pf=q.get('p')||sessionStorage.getItem('praxys_perfil'); if(pf==='2'||pf==='3'){ document.getElementById('fora').hidden=false; } }catch(_){}
+  try{
+    var n2=sessionStorage.getItem('praxys_nome')||'';
+    document.getElementById('wa').href='https://wa.me/5521999426534?text='+encodeURIComponent('Quero o link da aula gravada'+(n2?', '+n2:''));
+  }catch(_){}
+})();
+</script>
+</body>
+</html>

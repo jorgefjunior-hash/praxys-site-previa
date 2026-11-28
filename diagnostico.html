@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diagnóstico do Consultório | Práxys</title>
+  <meta name="description" content="Score de Maturidade Gestora: 10 perguntas para descobrir onde está o seu consultório. Diagnóstico gratuito da Praxys."/>
+  <!-- GA4 + Pixel do Meta + origem do lead (UTM) -->
+  <script src="praxys-tracking.js?v=20261108" data-consent="1"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #0D1B3E;
+      color: #1A1F2E;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+    button { font-family: inherit; }
+    input { font-family: inherit; }
+    input::placeholder { color: #9AA3B2; }
+    input:focus { border-color: #00B896 !important; box-shadow: 0 0 0 3px rgba(0,184,150,0.12); }
+
+    @keyframes diagFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    ::selection { background: rgba(0,184,150,0.25); }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React + Babel -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script type="text/babel" src="praxys-diag-data.jsx?v=20260922"></script>
+  <script type="text/babel" src="praxys-diag-ui.jsx?v=20260911"></script>
+  <script type="text/babel" src="praxys-diag-app.jsx?v=20260911"></script>
+  <script type="text/babel" src="praxys-diag-result.jsx?v=20261026b"></script>
+</body>
+</html>

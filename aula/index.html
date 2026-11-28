@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Aula gravada para médicos: 22 funcionários de IA no consultório · Praxys</title>
+  <meta name="description" content="Gravação da aula da Praxys para médicos com consultório: 22 funcionários de inteligência artificial apresentados, com os números de um consultório de verdade. Assista e, se quiser, agende uma demonstração do Praxys Assistant."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://www.praxys.med.br/aula/"/>
+  <meta property="og:title" content="Isto não é mais um chatbot. Nem mais um CRM."/>
+  <meta property="og:description" content="Aula gravada para médicos com consultório. 22 funcionários de inteligência artificial apresentados, com os números de um consultório de verdade."/>
+  <meta property="og:image" content="https://www.praxys.med.br/og-praxys.jpg"/>
+  <meta name="robots" content="index,follow"/>
+  <link rel="canonical" href="https://www.praxys.med.br/aula/"/>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"/>
+  <link rel="stylesheet" href="../praxys-site.css?v=20260911"/>
+
+  <!-- GA4 + Pixel do Meta + origem (UTM): o mesmo script do site inteiro -->
+  <script src="../praxys-tracking.js?v=20261108" data-consent="1"></script>
+
+  <style>
+    /* A página nasce para o celular: quem chega aqui apontou a câmera para o folder. */
+    html,body{background:var(--navy);color:#fff;}
+    .aula{display:flex;flex-direction:column;position:relative;}
+    .aula-top{padding:22px 22px 0;display:flex;align-items:center;gap:10px;}
+    .aula-top svg{width:26px;height:22px;color:#fff;}
+    .aula-top .nome{font-family:var(--sans);font-weight:700;letter-spacing:.22em;font-size:.95rem;}
+    .aula-top .tag{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;opacity:.6;margin-left:auto;}
+    .aula-hero{padding:34px 22px 22px;}
+    .eyebrow{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;padding:6px 12px;border-radius:3px;}
+    h1{font-family:var(--sans);font-weight:800;font-size:2.1rem;line-height:1.05;letter-spacing:-.02em;margin:22px 0 0;}
+    h1 .fina{display:block;font-weight:300;opacity:.7;}
+    .hero-p{font-size:1rem;line-height:1.55;opacity:.88;margin:18px 0 0;max-width:34rem;}
+    .hero-p b{font-weight:600;}
+    .quando{margin-top:24px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;}
+    .quando .dt{font-family:var(--sans);font-weight:800;font-size:1.35rem;letter-spacing:-.01em;}
+    .quando .ex{font-size:.85rem;opacity:.75;}
+    .onde{margin-top:14px;font-size:.9rem;line-height:1.55;opacity:.85;max-width:34rem;}
+    .onde b{font-weight:600;opacity:1;}
+    .aula-form{background:#fff;color:var(--charcoal);border-radius:16px 16px 0 0;padding:26px 22px 34px;margin-top:8px;}
+    .aula-form h2{font-family:var(--sans);font-weight:700;font-size:1.15rem;margin:0 0 4px;color:var(--navy);}
+    .aula-form .sub{font-size:.9rem;color:var(--muted);margin:0 0 18px;}
+    label{display:block;font-size:.8rem;font-weight:600;color:var(--navy);margin:14px 0 6px;letter-spacing:.02em;}
+    input[type=text],input[type=email],input[type=tel]{width:100%;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:14px;border:1.5px solid var(--border);border-radius:8px;background:var(--ivory);}
+    input:focus{outline:none;border-color:var(--teal);background:#fff;}
+    .canal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;}
+    .canal input{position:absolute;opacity:0;pointer-events:none;}
+    .canal span{display:block;text-align:center;padding:13px 8px;border:1.5px solid var(--border);border-radius:8px;font-weight:600;font-size:.95rem;color:var(--navy);cursor:pointer;background:var(--ivory);}
+    .canal input:checked + span{border-color:var(--teal);background:#e6f8f3;color:var(--teal-dk);}
+    .btn-enviar{width:100%;justify-content:center;margin-top:20px;padding:17px;font-size:1.05rem;}
+    .btn-enviar[disabled]{opacity:.6;cursor:default;transform:none;}
+    .lgpd{font-size:.76rem;line-height:1.5;color:var(--muted);margin:14px 0 0;}
+    .lgpd a{color:var(--muted);}
+    .erro{display:none;background:#fff3f2;color:#9b1c1c;border:1px solid #f5c6c2;border-radius:8px;padding:12px;font-size:.88rem;margin-top:14px;}
+    .promessa{margin-top:22px;padding-top:16px;border-top:1px solid var(--border);font-size:.85rem;line-height:1.55;color:var(--charcoal);}
+    .promessa b{color:var(--navy);}
+    .porta{margin-top:22px;padding:18px;border:1.5px solid var(--teal);border-radius:12px;background:#f3fbf8;text-align:center;}
+    .porta-t{font-size:1rem;font-weight:600;color:var(--navy);line-height:1.4;margin-bottom:12px;}
+    .porta-btn{width:100%;justify-content:center;font-size:1rem;padding:15px;box-sizing:border-box;}
+    .assina{padding:18px 22px 26px;font-size:.78rem;line-height:1.6;opacity:.7;}
+    @media (min-width:760px){
+      .aula{flex-direction:row;min-height:100vh;}
+      .aula-esq{flex:1.1;display:flex;flex-direction:column;}
+      .aula-form{margin:0;border-radius:0;flex:1;padding:56px 48px;display:flex;flex-direction:column;justify-content:center;}
+      .aula-form > *{max-width:30rem;}
+      .aula-hero{padding:56px 48px 24px;}
+      h1{font-size:3rem;}
+      .assina{position:absolute;left:0;bottom:0;width:52.4%;padding:24px 48px 40px;}
+      .aula-esq{padding-bottom:110px;}
+    }
+    /* 14/10: faixa automática pelo horário de Brasília (antes de 19h30 não aparece) */
+    .faixa-ao-vivo{display:none;position:sticky;top:0;z-index:50;background:#e0312b;color:#fff;padding:12px 16px;text-align:center;font-family:var(--sans);box-shadow:0 2px 10px rgba(0,0,0,.25);}
+    .faixa-ao-vivo.on{display:block;}
+    .faixa-ao-vivo .ft{font-weight:800;font-size:1.05rem;letter-spacing:.01em;display:block;margin-bottom:8px;}
+    .faixa-ao-vivo .ft i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#fff;margin-right:8px;vertical-align:1px;animation:pisca 1.2s infinite;}
+    .faixa-ao-vivo a{display:block;background:#fff;color:#c4211b;font-weight:800;font-size:1.05rem;text-decoration:none;padding:13px;border-radius:8px;max-width:26rem;margin:0 auto;}
+    .faixa-ao-vivo.grav{background:var(--teal);}
+    .faixa-ao-vivo.grav a{color:var(--navy);}
+    .faixa-ao-vivo.grav .ft i{display:none;}
+    @keyframes pisca{50%{opacity:.25}}
+    /* 15/10: pergunta de qualificação (médico com consultório) */
+    .perfil{display:grid;gap:8px;margin-top:6px;}
+    .perfil input{position:absolute;opacity:0;pointer-events:none;}
+    .perfil span{display:block;padding:13px 14px;border:1.5px solid var(--border);border-radius:8px;font-weight:600;font-size:.95rem;color:var(--navy);cursor:pointer;background:var(--ivory);line-height:1.3;}
+    .perfil input:checked + span{border-color:var(--teal);background:#e6f8f3;color:var(--teal-dk);}
+    .perfil input:focus-visible + span{outline:2px solid var(--teal);}
+    .opc{font-weight:400;color:var(--muted);}
+  </style>
+</head>
+<body>
+<div class="faixa-ao-vivo" id="faixa"><span class="ft" id="faixa-t"><i></i>Começou: assista agora</span><a id="faixa-a" href="https://youtu.be/bwXlS2SrqAc" target="_blank" rel="noopener" data-track="aula_faixa_ao_vivo">Assistir ao vivo no YouTube</a></div>
+<div class="aula">
+  <div class="aula-esq">
+    <div class="aula-top">
+      <svg viewBox="6 13 73 61" aria-hidden="true"><path d="M 8 66 L 34 66 L 64 30" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="miter"/><polygon points="76.8,14.6 72.5,37 55.5,23" fill="currentColor"/></svg>
+      <span class="nome">PRAXYS</span>
+      <span class="tag">Aula aberta para médicos</span>
+    </div>
+
+    <div class="aula-hero" id="depois" hidden>
+      <span class="eyebrow">A aula já aconteceu · gravação disponível</span>
+      <h1>Isto não é mais um chatbot.<span class="fina">Nem mais um CRM.</span></h1>
+      <p class="hero-p">
+        A aula de 14 de outubro está gravada (versão editada, 22 min). <b>22 funcionários de inteligência
+        artificial</b> apresentados, com os números do meu consultório.
+      </p>
+      <div class="quando">
+        <a class="btn btn-white" style="justify-content:center" href="https://youtu.be/bwXlS2SrqAc" target="_blank" rel="noopener" data-track="aula_gravacao">Assistir à gravação</a>
+      </div>
+      <div class="onde">
+        
+        <a href="https://wa.me/5521999426534?text=Ol%C3%A1!%20Vi%20a%20aula%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20(site%2Faula)" data-track="aula_oferta_depois" style="color:#fff;font-weight:600">Agendar demonstração no WhatsApp</a>
+      </div>
+    </div>
+    <div class="aula-hero" id="antes">
+      <span class="eyebrow">Ao vivo · gratuita · online</span>
+      <h1>Isto não é mais um chatbot.<span class="fina">Nem mais um CRM.</span></h1>
+      <p class="hero-p">
+        São <b>22 funcionários de inteligência artificial</b> cuidando do meu consultório
+        todos os dias. Vou abrir todos eles, ao vivo, e mostrar o que encontraram.
+        Os números são do meu consultório, não de slide.
+      </p>
+      <div class="quando">
+        <span class="dt">14 de outubro · quarta · 20h</span>
+        <span class="ex">cerca de 1h30</span>
+      </div>
+      <div class="onde">
+        <b>Online:</b> pelo link, de qualquer lugar
+      </div>
+    </div>
+
+  </div>
+
+  <form class="aula-form" id="f" novalidate>
+    <h2 id="f-titulo">Quero o link da aula</h2>
+    <p class="sub" id="f-sub">Nome e um jeito de eu te mandar o link. Só isso.</p>
+
+    <label for="nome">Seu nome</label>
+    <input type="text" id="nome" name="nome" autocomplete="name" maxlength="90" required placeholder="Como devo te chamar"/>
+
+    <label>Como quer receber? (pode marcar os dois)</label>
+    <div class="canal">
+      <label style="margin:0"><input type="checkbox" name="canal" value="whatsapp" checked/><span>WhatsApp</span></label>
+      <label style="margin:0"><input type="checkbox" name="canal" value="email"/><span>E-mail</span></label>
+    </div>
+
+    <div id="campo-whatsapp">
+      <label for="whatsapp">Seu WhatsApp</label>
+      <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" inputmode="numeric" maxlength="20" placeholder="(21) 9 9999-9999"/>
+    </div>
+    <label hidden>Como vai assistir?</label>
+    <div class="canal" hidden>
+      <label style="margin:0"><input type="radio" name="modo" value="online" checked/><span>Online</span></label>
+      <label style="margin:0"><input type="radio" name="modo" value="presencial"/><span>Presencial</span></label>
+    </div>
+    <p class="lgpd" id="aviso-presencial" hidden style="margin-top:8px">Presencial tem <b>vagas limitadas</b>: você recebe a confirmação da vaga pelo contato que deixou.</p>
+
+    <div id="campo-email" hidden>
+      <label for="email">Seu e-mail</label>
+      <input type="email" id="email" name="email" autocomplete="email" maxlength="120" placeholder="voce@exemplo.com.br"/>
+    </div>
+
+    <label id="perfil-l">Você é médico(a) e tem consultório ou clínica própria?</label>
+    <div class="perfil" role="radiogroup" aria-labelledby="perfil-l">
+      <label style="margin:0"><input type="radio" name="perfil" value="1" required/><span>Sim, tenho consultório/clínica</span></label>
+      <label style="margin:0"><input type="radio" name="perfil" value="2"/><span>Sou médico(a), mas não tenho consultório</span></label>
+      <label style="margin:0"><input type="radio" name="perfil" value="3"/><span>Não sou médico(a)</span></label>
+    </div>
+    <div id="campo-crm" hidden>
+      <label for="crm">CRM/UF <span class="opc">(opcional)</span></label>
+      <input type="text" id="crm" name="crm" maxlength="20" autocomplete="off" placeholder="Ex.: 52.12345-6/RJ"/>
+    </div>
+
+    <div class="erro" id="erro"></div>
+
+    <button type="submit" class="btn btn-primary btn-enviar" id="btn">Quero o link</button>
+
+    <p class="lgpd" id="lgpd">
+      Uso seu contato para mandar o link da aula e <b>dois lembretes no dia 14</b>. Depois disso,
+      nada, a não ser que você peça. <a href="../privacidade/">Política de privacidade</a>.
+    </p>
+
+    <p class="promessa" id="promessa">
+      <b>Sem grupo. Sem comunidade. Sem lista depois.</b><br>
+      Você recebe o link com um botão para salvar no calendário. No dia, dois lembretes. Só isso.
+    </p>
+
+    <div class="porta" id="porta">
+      <div class="porta-t">Já sabe que precisa disso e não quer esperar a aula?</div>
+      <a href="https://wa.me/5521999426534?text=Ol%C3%A1!%20Vi%20a%20aula%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20(site%2Faula)" data-track="aula_porta_lateral" class="btn btn-outline porta-btn">Agendar demonstração no WhatsApp</a>
+    </div>
+  </form>
+
+  <div class="assina">
+    <b>Praxys</b> · Ensino · Prática · Cuidado<br>
+    praxys.med.br
+  </div>
+</div>
+
+<script>
+(function(){
+  // 24/09/2026: o papel não morre no dia 14. Depois da aula, o mesmo QR abre a
+  // gravação e a oferta; o formulário passa a pedir contato para mandar a gravação.
+  var DEPOIS = Date.now() >= Date.parse('2026-10-15T00:00:00-03:00');
+  if (DEPOIS) {
+    document.getElementById('antes').hidden = true;
+    document.getElementById('depois').hidden = false;
+    document.getElementById('f-titulo').textContent = 'Quero a gravação';
+    document.getElementById('f-sub').textContent = 'Nome e um jeito de eu te mandar o link da gravação. Só isso.';
+    var lm = document.querySelector('label[for=nome]');
+    var modoBloco = document.querySelector('input[name=modo]');
+    if (modoBloco) { modoBloco.closest('.canal').previousElementSibling.hidden = true; modoBloco.closest('.canal').hidden = true; }
+    document.getElementById('lgpd').innerHTML = 'Uso seu contato para mandar o link da gravação. Depois disso, nada, a não ser que você peça. <a href="../privacidade/">Política de privacidade</a>.';
+    document.getElementById('promessa').innerHTML = '<b>Sem grupo. Sem comunidade. Sem lista depois.</b><br>Você recebe o link da gravação. Só isso.';
+    document.querySelector('#porta .porta-t').textContent = 'Já viu a aula? Veja o sistema funcionando no seu consultório.';
+    document.querySelector('#porta .porta-btn').textContent = 'Agendar demonstração no WhatsApp';
+  }
+  var f=document.getElementById('f'), btn=document.getElementById('btn'), erro=document.getElementById('erro');
+  var cW=document.getElementById('campo-whatsapp'), cE=document.getElementById('campo-email');
+  var radios=f.querySelectorAll('input[name=canal]');
+  function canais(){ return Array.prototype.map.call(f.querySelectorAll('input[name=canal]:checked'), function(i){ return i.value; }); }
+  function mostra(){ var c=canais(); cW.hidden=c.indexOf('whatsapp')<0; cE.hidden=c.indexOf('email')<0;
+    var pres=f.querySelector('input[name=modo]:checked').value==='presencial'; document.getElementById('aviso-presencial').hidden=!pres; }
+  var modos=f.querySelectorAll('input[name=modo]'); for(var k=0;k<modos.length;k++) modos[k].addEventListener('change',mostra);
+  for(var i=0;i<radios.length;i++) radios[i].addEventListener('change',mostra);
+  function perfil(){ var p=f.querySelector('input[name=perfil]:checked'); return p?p.value:''; }
+  var ps=f.querySelectorAll('input[name=perfil]'); for(var j=0;j<ps.length;j++) ps[j].addEventListener('change',function(){ document.getElementById('campo-crm').hidden=(perfil()==='3'||!perfil()); });
+  mostra();
+
+  // origem: de onde veio o QR/anúncio; fica gravada junto com o lead (utm_source, utm_medium, utm_campaign)
+  var q=new URLSearchParams(location.search);
+  var origem='Aula 14/10 · '+(q.get('utm_source')||'direto')+(q.get('utm_medium')?' / '+q.get('utm_medium'):'')+(q.get('utm_campaign')?' / '+q.get('utm_campaign'):'');
+  try{ sessionStorage.setItem('praxys_origem',origem); }catch(_){}
+
+  function falha(msg){ erro.textContent=msg; erro.style.display='block'; btn.disabled=false; btn.textContent='Quero o link'; }
+
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault(); erro.style.display='none';
+    var nome=f.nome.value.trim(), cs=canais(), c=cs.join(',');
+    if(!cs.length) return falha('Marca pelo menos um: WhatsApp ou e-mail.');
+    var whatsapp=cs.indexOf('whatsapp')>=0?f.whatsapp.value.trim():'', email=cs.indexOf('email')>=0?f.email.value.trim():'';
+    if(nome.length<2) return falha('Me diz seu nome.');
+    if(cs.indexOf('whatsapp')>=0 && whatsapp.replace(/\D/g,'').length<10) return falha('Confere o WhatsApp, precisa do DDD.');
+    if(cs.indexOf('email')>=0 && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return falha('Confere o e-mail.');
+    var p=perfil(); if(!p) return falha('Marca se você é médico(a) e tem consultório.');
+    var crm=(p==='3')?'':f.crm.value.replace(/[\r\n<>]/g,'').trim();
+    btn.disabled=true; btn.textContent='Enviando…';
+
+    var modo=f.querySelector('input[name=modo]:checked').value;
+    var dados={nome:nome,email:email,whatsapp:whatsapp,origem:origem,nivel:(DEPOIS?'aula-14out-gravacao':'aula-14out-'+modo)};
+    dados.respostas='Perfil: '+({'1':'Medico(a) COM consultorio/clinica','2':'Medico(a) SEM consultorio','3':'Nao e medico(a)'})[p]+(crm?' | CRM/UF: '+crm:'');
+    try{ Object.assign(dados, window.praxysOrigem ? window.praxysOrigem() : {}); }catch(_){}
+    fetch('../registrar-lead.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dados)})
+      .then(function(r){ return r.json().catch(function(){ return {ok:r.ok}; }); })
+      .then(function(j){
+        if(!j||!j.ok) throw new Error(j&&j.erro||'x');
+        try{ window.praxysTrack && praxysTrack('aula_inscricao'); }catch(_){}
+        try{ sessionStorage.setItem('praxys_nome',nome); sessionStorage.setItem('praxys_perfil',p); }catch(_){}
+        location.href='obrigado.html?c='+c+'&m='+modo+'&p='+p;
+      })
+      .catch(function(e){
+        if(String(e.message)==='limite') return falha('Muitas tentativas deste aparelho. Tenta de novo daqui a pouco, ou chama no WhatsApp (21) 99942-6534.');
+        falha('Não consegui registrar agora. Chama direto no WhatsApp (21) 99942-6534 que eu mando o link.');
+      });
+  });
+})();
+</script>
+<script>
+(function(){
+  // Faixa do topo: muda sozinha pelo horário de Brasília (compara em UTC; não depende do fuso do celular).
+  var INI=Date.parse('2026-10-14T19:30:00-03:00'), FIM=Date.parse('2026-10-14T22:30:00-03:00');
+  var t=Date.now(); try{ var s=new URLSearchParams(location.search).get('simular'); if(s) t=Date.parse(s+'-03:00'); }catch(_){}
+  if(!(t>=INI)) return;
+  var f=document.getElementById('faixa'); if(!f) return;
+  if(t>=FIM){ f.className='faixa-ao-vivo grav on'; document.getElementById('faixa-t').textContent='A aula já aconteceu'; var a=document.getElementById('faixa-a'); a.textContent='Assistir à gravação'; a.setAttribute('data-track','aula_faixa_gravacao'); }
+  else { f.className='faixa-ao-vivo on'; }
+})();
+</script>
+</body>
+</html>

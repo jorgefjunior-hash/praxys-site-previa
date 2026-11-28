@@ -1,324 +1,122 @@
-<!DOCTYPE html>
-<html lang="pt-BR" data-root="">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Praxys Assistant · Sistema de gestão do consultório médico</title>
-<meta name="description" content="Atendimento 24h no WhatsApp oficial, Kanban de leads, origem do paciente, histórico e confirmação de consulta e O Gerente, que responde com os números do seu consultório. Feito por médico.">
 <meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Praxys · Gestão de carreira médica, de médico para médico</title>
+<meta name="description" content="Praxys: o Praxys Assistant, gestão do consultório com IA no WhatsApp oficial; o Praxys Hub, estúdio e sala em Nova Iguaçu (RJ); e cursos para médicos.">
+
 <link rel="canonical" href="https://www.praxys.med.br/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Praxys">
 <meta property="og:url" content="https://www.praxys.med.br/">
-<meta property="og:title" content="Praxys Assistant · Sistema de gestão do consultório médico">
-<meta property="og:description" content="Atendimento 24h no WhatsApp oficial, Kanban de leads, origem do paciente, histórico e confirmação de consulta e O Gerente, que responde com os números do seu consultório. Feito por médico.">
-<meta property="og:image" content="https://www.praxys.med.br/assets/og-assistant.jpg">
+<meta property="og:title" content="Praxys · Gestão de carreira médica, de médico para médico">
+<meta property="og:description" content="Praxys: o Praxys Assistant, gestão do consultório com IA no WhatsApp oficial; o Praxys Hub, estúdio e sala em Nova Iguaçu (RJ); e cursos para médicos.">
+<meta property="og:image" content="https://www.praxys.med.br/assets/eco/og-praxys.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d1c3d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2410">
-<script src="assets/site.js?v=2410" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/eco/eco.css?v=2711">
+<link rel="preload" as="image" href="assets/eco/kanban1.webp" type="image/webp">
+<script src="praxys-tracking.js?v=20261108" data-consent="1" data-ck-link="manual"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.praxys.med.br/#organizacao","name":"Praxys","alternateName":"Praxys Assistant","slogan":"Gestão de carreira médica, de médico para médico","url":"https://www.praxys.med.br/","logo":"https://www.praxys.med.br/apple-touch-icon.png","image":"https://www.praxys.med.br/assets/eco/og-praxys.jpg","description":"Praxys é uma empresa de gestão de carreira médica, feita por médico para médico: sistema de gestão com IA para consultório (Praxys Assistant), estúdio e sala em Nova Iguaçu, RJ (Praxys Hub) e cursos (Praxys Cursos).","email":"contato@praxys.med.br","founder":{"@id":"https://www.praxys.med.br/#jorge"},"brand":[{"@type":"Brand","name":"Praxys Assistant","url":"https://www.praxys.med.br/assistant/"},{"@type":"Brand","name":"Praxys Hub","url":"https://www.praxys.med.br/hub/"},{"@type":"Brand","name":"Praxys Cursos","url":"https://www.praxys.med.br/cursos/"}],"subOrganization":{"@id":"https://www.praxys.med.br/hub/#local"},"sameAs":["https://www.instagram.com/praxys.med/","https://www.youtube.com/@praxysmed","https://www.facebook.com/profile.php?id=61589681429745"]},{"@type":"Person","@id":"https://www.praxys.med.br/#jorge","name":"Jorge Ferreira","jobTitle":"Fundador da Praxys","description":"Médico, professor universitário desde 2015 e mestre desde 2009.","worksFor":{"@id":"https://www.praxys.med.br/#organizacao"}},{"@type":"WebSite","@id":"https://www.praxys.med.br/#site","name":"Praxys","alternateName":"Praxys Assistant","url":"https://www.praxys.med.br/","inLanguage":"pt-BR","publisher":{"@id":"https://www.praxys.med.br/#organizacao"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é a Praxys?","acceptedAnswer":{"@type":"Answer","text":"Um ecossistema de gestão de carreira médica com três frentes: o Praxys Assistant, sistema de gestão do consultório com IA no WhatsApp oficial; o Praxys Hub, estúdio de gravação, espaço de treinamento e sala clínica em Nova Iguaçu, RJ; e o Praxys Cursos, com cursos gravados e aulas práticas."}},{"@type":"Question","name":"A Praxys atende pacientes?","acceptedAnswer":{"@type":"Answer","text":"Não. A Praxys não atende pacientes e não participa da decisão clínica. No Praxys Assistant, o agendamento é feito em nome do consultório, que decide a agenda."}},{"@type":"Question","name":"O Praxys Assistant substitui o prontuário?","acceptedAnswer":{"@type":"Answer","text":"Não. O prontuário continua no sistema que o consultório já usa."}},{"@type":"Question","name":"Onde fica o Praxys Hub?","acceptedAnswer":{"@type":"Answer","text":"Em Nova Iguaçu, RJ. O endereço completo vai na confirmação da reserva."}},{"@type":"Question","name":"Quem pode usar o Hub?","acceptedAnswer":{"@type":"Answer","text":"O estúdio e o espaço de treinamento recebem profissionais da área da saúde e do meio acadêmico, mesmo sem registro em conselho. A sala clínica é só para médico com CRM ativo."}}]}</script>
 </head>
 <body>
-<div class="prev">PRÉVIA para o OK do Jorge · não é o site oficial · sem medição (Google e Meta desligados) · o botão abre o WhatsApp de verdade</div>
-<header class="top" id="top">
-  <div class="wrap">
-    <a class="logo" href="" aria-label="Praxys Assistant, início"><img src="assets/logo.svg" alt="Praxys" width="160" height="34"></a>
-    <nav aria-label="Principal">
-      <a href="assistant/">O sistema</a>
-      <a href="#funcionarios">Funcionários de IA</a>
-      <a href="#seguranca">Segurança</a>
-      <a href="#implantacao">Implantação</a>
-      <a href="#perguntas">Perguntas</a>
-    </nav>
-    <a class="btn btn-sm wa" href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20%28site%2Fhome-topo%29" data-codigo="home-topo" data-track="demo_click" target="_blank" rel="noopener">Agendar demonstração</a>
-    <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="hd"><div class="wrap in">
+<a class="logo" href="./" aria-label="Praxys, início"><img src="assets/eco/logo-praxys.svg" alt="Praxys" width="107" height="26"></a>
+<nav class="nav" aria-label="Principal"><a href="assistant/">Assistant</a><a href="hub/">Hub</a><a href="cursos/">Cursos</a><a href="#quem-faz">Quem somos</a><a class="btn" href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20%28site/home%29">Agendar demonstração</a></nav>
+<button class="tg" type="button" aria-expanded="false" aria-controls="painel" aria-label="Abrir menu"><span></span></button>
+</div>
 </header>
-<main>
-<section class="hero">
-  <div class="wrap grid">
-    <div>
-      <p class="eyebrow">Praxys Assistant · para médicos com consultório</p>
-      <h1>O sistema de gestão do consultório <em class="s">que fecha a conta.</em></h1>
-      <p class="lead">Atendimento automático no WhatsApp oficial, cada contato num quadro, a origem de cada paciente e funcionários de IA que respondem com os números do seu consultório. Para decidir com número, não com achismo.</p>
-      <a class="btn wa" href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20%28site%2Fhome%29" data-codigo="home" data-track="demo_click" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>Agendar demonstração no WhatsApp</a>
-      <p class="sig"><span class="nw">Jorge Ferreira · fundador da Praxys ·</span> <span class="nw">médico, usa o sistema no próprio consultório</span></p>
-    </div>
-    <div class="stage">
-      <div class="browser">
-        <div class="bar"><i></i><i></i><i></i><b>Praxys Assistant · Kanban de leads</b></div>
-        <div class="crop"><img src="assets/kanban1.jpg" alt="Tela real do Kanban de leads do Praxys Assistant: colunas Novo Lead, Qualificação, Proposta e Negociação, com a fonte de cada contato. Nomes fictícios e valores borrados." width="1800" height="1090" fetchpriority="high"></div>
-      </div>
-      <span class="tag">Tela real do sistema · nomes fictícios</span>
-      <div class="phone" aria-label="Vídeo de 40 segundos: o que o Praxys Assistant faz"><video muted playsinline loop autoplay preload="metadata" poster="assets/capa_40s_site.jpg"><source src="assets/video_40s_site.mp4?v=2410" type="video/mp4"></video></div>
-    </div>
-  </div>
-</section>
+<nav id="painel" class="pn" aria-label="Menu" hidden><ul><li><a href="assistant/"><span class="num">01</span><b>Assistant</b><small>Gestão do consultório com IA</small></a></li><li><a href="hub/"><span class="num">02</span><b>Hub</b><small>Estúdio, set de consultório e sala</small></a></li><li><a href="cursos/"><span class="num">03</span><b>Cursos</b><small>Cursos gravados e aulas práticas</small></a></li><li><a href="#quem-faz"><span class="num" aria-hidden="true"></span><b>Quem somos</b><small>De médico para médico</small></a></li></ul><a class="btn" href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20%28site/home%29">Agendar demonstração</a></nav>
+<main id="conteudo">
 
-<div class="trust">
-  <div class="wrap">
-    <div><b>WhatsApp oficial da Meta</b>No número que o consultório já usa, que continua no seu celular.</div>
-    <div><b>LGPD</b>A Praxys trata os dados como operadora, com contrato de tratamento de dados.</div>
-    <div><b>IA como apoio</b>Não faz diagnóstico. Quem decide é o médico (CFM 2.454/2026).</div>
-    <div><b>Feito por médico</b>Roda primeiro no consultório do Jorge, em Nova Iguaçu.</div>
-  </div>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Ensino · Prática · Cuidado</p>
+<h1>Gestão de carreira médica. De médico para médico.</h1>
+<p class="lead">O sistema que organiza o consultório, o espaço para gravar, ensinar e atender, e os cursos para aprender com quem usa tudo isso no próprio consultório.</p>
+<div class="acoes"><a class="btn" href="#caminho">Qual caminho é o seu?</a><a class="link" href="assistant/">Conhecer o Praxys Assistant <span class="seta" aria-hidden="true">→</span></a></div>
+<p class="assin"><img src="assets/eco/jorge-retrato.webp" alt="" width="40" height="40" loading="lazy"><span>Jorge Ferreira · fundador da Praxys · médico, usa o sistema no próprio consultório</span></p>
+<div class="mosaico">
+<figure><img src="assets/eco/kanban1.webp" alt="Tela do Praxys Assistant: quadro com cada contato por etapa, nomes fictícios" width="1000" height="606" fetchpriority="high"><figcaption><span class="num">01</span>Assistant · tela real, nomes fictícios</figcaption></figure>
+<figure><img src="assets/eco/hub-estudio-800.webp" alt="Estúdio do Praxys Hub com mesa oval, microfones e iluminação" width="800" height="667" loading="lazy" style="object-position:center"><figcaption><span class="num">02</span>Hub · estúdio</figcaption></figure>
+<figure><img src="assets/eco/hub-consultorio.webp" alt="Sala clínica do Praxys Hub com mesa de atendimento" width="720" height="1280" loading="lazy" style="object-position:center 40%"><figcaption><span class="num">03</span>Cursos · set de aula prática</figcaption></figure>
 </div>
+</div></section>
 
-<section class="white">
-  <div class="wrap split">
-    <div>
-      <p class="eyebrow">O problema que ninguém te contou</p>
-      <h2>Você trabalhou o mês inteiro. <em class="s">Para onde foi o dinheiro?</em></h2>
-      <p class="lead" style="margin-top:22px">Agenda cheia não é sinônimo de lucro. O paciente escreve às dez da noite e ninguém responde. A recepção virou central de mensagens. E você paga Google e Instagram sem saber qual dos dois enche a agenda.</p>
-    </div>
-    <div>
-      <div class="big-num">530</div>
-      <p style="font-size:20px;font-weight:600;margin:10px 0 6px">pacientes pararam de voltar no último ano. Eu não sabia.</p>
-      <p class="note">Achado do consultório do Jorge. Não é média de mercado nem garantia do que você vai encontrar no seu.</p>
-      <p class="quote" style="margin-top:44px">“O problema não era falta de paciente. Era falta de alguém olhando a operação enquanto eu atendia.”</p>
-    </div>
-  </div>
-</section>
+<section class="s" id="frentes"><div class="wrap">
+<div class="s-head rv"><p class="eyebrow">O ecossistema</p><h2>Três frentes. Uma forma de trabalhar.</h2><p>Cada frente tem a sua página, o seu público e o seu caminho. Escolha a sua.</p></div>
+<div class="frentes">
+<a class="frente principal rv" href="assistant/"><div class="topo"><span class="num">01</span><span class="tag">Para quem tem consultório</span></div><h3>Praxys Assistant</h3><p>O gerente de IA e os funcionários de IA que atendem no WhatsApp oficial, organizam cada contato e mostram os números do consultório.</p><ul><li>Atendimento 24h no WhatsApp oficial da Meta</li><li>Cada contato num quadro, com a origem</li><li>O Gerente responde com os números do consultório</li></ul><span class="ir">Conhecer o Assistant <span class="seta" aria-hidden="true">→</span></span></a>
+<a class="frente rv" href="hub/"><div class="topo"><span class="num">02</span><span class="tag">Para quem grava, ensina ou atende</span></div><h3>Praxys Hub</h3><p>Estúdio de gravação, espaço de treinamento e sala clínica, que também vira set de aula prática, em Nova Iguaçu, RJ.</p><ul><li>Cursos e aulas práticas</li><li>Podcast e conteúdo para as suas redes</li><li>Por hora, por turno ou fixo na semana</li></ul><span class="ir">Conhecer o Hub <span class="seta" aria-hidden="true">→</span></span></a>
+<a class="frente rv" href="cursos/"><div class="topo"><span class="num">03</span><span class="tag">Para quem quer aprender</span></div><h3>Praxys Cursos</h3><p>Cursos gravados e aulas práticas, feitos por quem usa no consultório o que ensina. O primeiro é o Praxys AI.</p><ul><li>IA no consultório, sem jargão</li><li>Aulas práticas no set do Hub</li><li>Aula aberta gravada</li></ul><span class="ir">Ver os cursos <span class="seta" aria-hidden="true">→</span></span></a>
+</div>
+</div></section>
 
-<section id="sistema">
-  <div class="wrap">
-    <p class="eyebrow">O sistema</p>
-    <h2 style="max-width:18ch">Do primeiro “oi” no WhatsApp ao número do fim do mês.</h2>
-    <p class="lead" style="margin-top:20px">Cinco partes que conversam entre si. Telas reais, com nomes fictícios e valores borrados.</p>
-    <div class="feat">
-      <div class="txt">
-        <p class="n">01 · ATENDIMENTO 24H</p>
-        <h3>O paciente escreve às 22h. Tem resposta.</h3>
-        <p class="muted">Responde, tira dúvida administrativa e marca nas regras que você definir, no WhatsApp oficial da Meta. Entende áudio e avisa que é um assistente virtual.</p>
-        <ul><li>No número que você já usa (modo Coexistência)</li><li>WhatsApp, Instagram e Facebook numa caixa de entrada só</li><li>A secretária liga, desliga e assume qualquer conversa</li></ul>
-        <span class="cond">Agenda: depende da integração com o seu sistema ou do Google Agenda</span>
-      </div>
-      <div><div class="night"><p class="t">Sábado · 22h04</p><p class="m">“Boa noite, tem horário na terça?”</p><p class="t" style="margin-top:28px">22h04 · assistente virtual do consultório</p><p class="m r">Boa noite! Tenho terça às 10h ou às 15h. Qual fica melhor?</p><p class="cap">Exemplo de conversa. As respostas seguem as regras e os horários que você aprovar.</p></div></div>
-    </div>
-    <div class="feat rev">
-      <div class="txt">
-        <p class="n">02 · KANBAN DE LEADS</p>
-        <h3>Todo contato vira um card. Num quadro só.</h3>
-        <p class="muted">Novo contato, qualificação, proposta, negociação. A equipe vê em que etapa cada um está e há quanto tempo está parado.</p>
-        
-      </div>
-      <div><div class="shot"><img src="assets/kanban1.jpg" alt="Kanban de leads com quatro etapas e a fonte de cada contato" loading="lazy" width="1800" height="1090"></div><p class="shot-cap">Tela real do sistema · nomes fictícios</p></div>
-    </div>
+<section class="s" id="caminho"><div class="wrap narrow">
+<div class="s-head rv"><p class="eyebrow">Qual caminho é o seu?</p><h2>Diga o que você precisa. A gente mostra a porta.</h2></div>
+<div class="caminhos rv"><a class="caminho" href="assistant/"><span class="q">Tenho consultório e quero organizar o atendimento no WhatsApp oficial.</span><span class="r"><span class="seta" aria-hidden="true">→</span><b>Praxys Assistant</b></span></a><a class="caminho" href="hub/"><span class="q">Quero gravar meu curso, minha aula prática ou meu podcast.</span><span class="r"><span class="seta" aria-hidden="true">→</span><b>Praxys Hub</b></span></a><a class="caminho" href="hub/#usos"><span class="q">Quero gravar o conteúdo da semana para as minhas redes.</span><span class="r"><span class="seta" aria-hidden="true">→</span><b>Praxys Hub</b></span></a><a class="caminho" href="hub/#usos"><span class="q">Preciso de sala clínica por hora ou por turno.</span><span class="r"><span class="seta" aria-hidden="true">→</span><b>Praxys Hub</b></span></a><a class="caminho" href="cursos/"><span class="q">Quero aprender a usar IA no consultório.</span><span class="r"><span class="seta" aria-hidden="true">→</span><b>Praxys Cursos</b></span></a></div>
+</div></section>
 
-    <div class="feat">
-      <div class="txt">
-        <p class="n">03 · ORIGEM DO PACIENTE</p>
-        <h3>De onde veio cada paciente.</h3>
-        <p class="muted">Google, Meta (Instagram e Facebook), site ou indicação, no próprio card. Com a agenda e as contas de anúncio ligadas, você vê qual caminho traz paciente.</p>
-        <span class="cond">Depende da integração com a sua agenda e com as contas de anúncio</span>
-      </div>
-      <div><div class="shot tall"><img src="assets/kanban3.jpg" alt="Coluna Novo Lead com a fonte de cada contato: Google e Meta" loading="lazy" width="720" height="1800"></div><p class="shot-cap">Tela real do sistema · nomes fictícios</p></div>
-    </div>
+<section class="s"><div class="wrap">
+<div class="numeros rv">
+<div><strong>22</strong><span>funcionários de IA por trás do Gerente, no Praxys Assistant</span></div>
+<div><strong>24h</strong><span>de atendimento no WhatsApp oficial da Meta, no número do consultório</span></div>
+<div><strong>3</strong><span>ambientes no Praxys Hub: estúdio, treinamento e sala clínica</span></div>
+<div><strong>2015</strong><span>desde quando o Jorge dá aula na universidade</span></div>
+</div>
+</div></section>
 
-    <div class="feat rev">
-      <div class="txt">
-        <p class="n">04 · HISTÓRICO E CONFIRMAÇÃO</p>
-        <h3>A história de cada paciente. E a agenda de amanhã confirmada.</h3>
-        <p class="muted">Quem marcou, quem voltou, quem sumiu. Confirmação e lembrete automáticos em modelos oficiais da Meta; a secretária vê quem não respondeu e escolhe avisar.</p>
-        <ul><li>Sem prontuário: o prontuário continua no sistema que você já usa</li><li>Quem recusou mensagem não é recontatado</li></ul>
-      </div>
-      <div><div class="shot"><img src="assets/agenda.jpg" alt="Painel do dia com o botão Avisar os 2 não confirmados" loading="lazy" width="1800" height="1073"></div><p class="shot-cap">Tela real do sistema · dados borrados</p></div>
-    </div>
+<section class="s"><div class="wrap">
+<div class="s-head rv"><p class="eyebrow">Como a Praxys trabalha</p><h2>Sem promessa. Com conta e limite.</h2></div>
+<div class="principios">
+<div class="rv"><span class="num">01</span><h3>Quem ensina, usa.</h3><p>O sistema roda primeiro no consultório do Jorge, em Nova Iguaçu, antes de chegar ao seu.</p></div>
+<div class="rv"><span class="num">02</span><h3>Conta e limite.</h3><p>A gente mostra o que funciona e do que depende. O escopo vem por escrito, antes de qualquer pagamento.</p></div>
+<div class="rv"><span class="num">03</span><h3>O médico decide.</h3><p>A IA faz a conta e aponta. A decisão clínica é sempre de quem atende.</p></div>
+</div>
+</div></section>
 
-    <div class="feat">
-      <div class="txt">
-        <p class="n">05 · O GERENTE</p>
-        <h3>Você pergunta. Ele responde com os números do consultório.</h3>
-        <p class="muted">Um lugar só para perguntar sobre agenda, financeiro, anúncio e pacientes. Cada resposta mostra a fonte, o período e se os números foram conferidos.</p>
-        <span class="cond">Depende da integração com a sua agenda, anúncios e dados de custo</span>
-      </div>
-      <div><div class="shot dark-shot"><img src="assets/gerente2.jpg" alt="O Gerente respondendo quantos contatos o anúncio trouxe na semana passada, com fonte, período e números conferidos" loading="lazy" width="1800" height="1086"></div><p class="shot-cap">Tela real do sistema · dados borrados</p></div>
-    </div>
+<section class="s" id="quem-faz"><div class="wrap quem">
+<figure class="rv"><img src="assets/eco/jorge-retrato.webp" alt="Jorge Ferreira, fundador da Praxys" width="800" height="625" loading="lazy"></figure>
+<div class="rv"><p class="eyebrow">Quem faz</p><h2>Eu não sou de tecnologia. Eu sou dono de consultório.</h2>
+<blockquote>Criei a Praxys porque a dor era minha: um consultório que precisava de gestão, um lugar para gravar e ensinar, e um jeito de aprender sem jargão.</blockquote>
+<p class="assin"><span>Jorge Ferreira · fundador da Praxys · médico, professor universitário desde 2015 · Nova Iguaçu, RJ</span></p></div>
+</div></section>
 
-    <p style="margin-top:12px"><a class="link" href="assistant/">Ver o sistema inteiro por dentro</a></p>
-  </div>
-</section>
-
-<section class="dark" id="perguntas-do-dono">
-  <div class="wrap">
-    <p class="eyebrow">As 4 perguntas de todo dono de consultório</p>
-    <h2 style="max-width:20ch">A IA faz a conta. <em class="s">Você toma a decisão.</em></h2>
-    <p class="lead" style="margin-top:20px">Na aula aberta gravada, o Gerente respondeu ao vivo, com os dados do consultório do Jorge. Com os seus dados, ele responde as suas.</p>
-    <div class="q4">
-      <div><span>01</span><p>Quanto custa o meu consultório por mês?</p></div>
-      <div><span>02</span><p>Quanto sobra líquido para mim de cada consulta?</p></div>
-      <div><span>03</span><p>Quantas consultas faltam para a minha meta?</p></div>
-      <div><span>04</span><p>Qual preço cobre o custo, o meu salário e a margem que eu quero?</p></div>
-    </div>
-    <p class="note" style="margin-top:22px">O seu salário entra na conta como custo, não como lucro. Depende dos dados de custo e da integração com a agenda.</p>
-  </div>
-</section>
-
-<section id="funcionarios" class="white">
-  <div class="wrap">
-    <div class="split" style="align-items:end">
-      <div>
-        <p class="eyebrow">Por trás do Gerente</p>
-        <h2>25 funcionários de IA. <em class="s">Você conversa com um.</em></h2>
-      </div>
-      <p class="lead">Cada um responde uma pergunta do consultório. Você pergunta do seu jeito, e a Porta de entrada leva a pergunta ao funcionário certo. Tudo volta para você num lugar só.</p>
-    </div>
-    <div class="idx">
-      <div><h4>O dinheiro entra</h4><ol>
-        <li><b>1 · Leitor de fontes</b><em>O que o sistema da clínica e o banco registraram?</em></li>
-        <li><b>2 · Bate o mês</b><em>O que eu vendi entrou na conta?</em></li>
-        <li><b>3 · Arruma o sistema</b><em>O cadastro e os lançamentos estão certos?</em></li></ol>
-        <h4 style="margin-top:34px">O caixa</h4><ol>
-        <li><b>9 · Fechei o mês?</b><em>Posso dar o mês por fechado?</em></li>
-        <li><b>10 · Vai faltar dinheiro?</b><em>O caixa fecha no azul nos próximos 3 meses?</em></li>
-        <li><b>11 · Reserva do consultório</b><em>Quanto devo guardar por mês?</em></li></ol></div>
-      <div><h4>O dinheiro sai e o preço</h4><ol>
-        <li><b>4 · Deu lucro?</b><em>O consultório se pagou no mês?</em></li>
-        <li><b>5 · Quanto custa atender</b><em>Quanto me custa cada consulta e cada exame?</em></li>
-        <li><b>6 · Confere o contador</b><em>A guia de imposto está certa?</em></li>
-        <li><b>7 · O convênio paga?</b><em>O convênio pagou o que eu atendi?</em></li>
-        <li><b>8 · Quantos fizeram exame?</b><em>Dos exames que indiquei, quantos foram feitos? (em validação da integração com o receituário digital)</em></li></ol></div>
-      <div><h4>O paciente</h4><ol>
-        <li><b>12 · Quem sumiu</b><em>Quem deveria ter voltado e não voltou?</em></li>
-        <li><b>13 · Tem vaga?</b><em>Onde a agenda está vazia, e quanto isso custa?</em></li>
-        <li><b>14 · A minha carteira</b><em>Quantos pacientes ainda são meus?</em></li>
-        <li><b>15 · O que os pacientes estão dizendo</b><em>Como estão minhas avaliações?</em></li>
-        <li><b>16 · Quem indica</b><em>De onde vem o paciente novo?</em></li></ol>
-        <h4 style="margin-top:34px">Trazer paciente</h4><ol>
-        <li><b>17 · Custo por paciente</b><em>O anúncio está trazendo paciente?</em></li>
-        <li><b>18 · Marketing</b><em>Por onde falar, e com que texto?</em></li>
-        <li class="off"><b>19 · Vídeo com avatar</b><em>Em pausa.</em></li></ol></div>
-      <div><h4>A casa</h4><ol>
-        <li><b>20 · Apoio à secretária</b><em>O que dá para tirar das costas da secretária?</em></li>
-        <li><b>21 · Os aparelhos</b><em>Cada aparelho está se pagando?</em></li>
-        <li><b>22 · Estou protegido?</b><em>O que me expõe e vence sem avisar?</em></li></ol>
-        <h4 style="margin-top:34px">A gestão</h4><ol>
-        <li><b>23 · Porta de entrada</b><em>Para quem vai a minha pergunta?</em></li>
-        <li><b>24 · Como está o consultório</b><em>Como está tudo, numa mensagem só?</em></li>
-        <li><b>25 · Minha hora vale quanto?</b><em>Consulta, exame ou aula: o que rende mais por hora?</em></li></ol></div>
-    </div>
-    <div class="howto">
-      <div><b>Eles só leem.</b><span class="muted">Nunca alteram nada nos seus sistemas.</span></div>
-      <div><b>Não inventam número.</b><span class="muted">Cada resposta vem de conta conferida, com a fonte.</span></div>
-      <div><b>Eles apontam. Você decide.</b><span class="muted">Sem diagnóstico, parecer jurídico ou consultoria tributária.</span></div>
-    </div>
-    <p class="note">Depende das integrações e dos dados do seu consultório. O escopo exato que entra no seu consultório é definido na demonstração e aprovado por escrito antes da contratação.</p>
-  </div>
-</section>
-
-<section class="dark" id="video">
-  <div class="wrap vids">
-    <div>
-      <p class="eyebrow">Por dentro do sistema · vídeos</p>
-      <h2>O seu consultório, <em class="s">por dentro.</em></h2>
-      <p class="lead" style="margin-top:20px">O que você e a sua secretária veem na tela, em menos de um minuto.</p>
-      <ol class="vlist">
-        <li>Todo contato vira um card, por etapa</li>
-        <li>De onde cada paciente veio</li>
-        <li>Atendimento 24 horas no WhatsApp oficial</li>
-        <li>Quem não confirmou, e a decisão de avisar</li>
-        <li>O Gerente respondendo com a fonte</li>
-      </ol>
-    </div>
-    <div class="vpair">
-      <figure><div class="phone"><video controls playsinline preload="none" poster="sistema/PDS_pagina_poster.jpg"><source src="sistema/PDS_pagina.mp4?v=2410" type="video/mp4"></video></div><figcaption>Por dentro do sistema · 57 s</figcaption></figure>
-      <figure><div class="phone"><video controls playsinline preload="none" poster="assets/capa_40s_site.jpg"><source src="assets/video_40s_site.mp4?v=2410" type="video/mp4"></video></div><figcaption>O que ele faz · 40 s</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="seguranca">
-  <div class="wrap">
-    <div class="split" style="align-items:end">
-      <div><p class="eyebrow">Segurança, LGPD e CFM</p><h2>O que ele faz. <em class="s">E o que ele não faz.</em></h2></div>
-      <p class="lead">Funciona porque está instalado num ambiente seguro, ligado 24 horas e ajustado ao seu consultório. Não é um arquivo solto no seu computador.</p>
-    </div>
-    <div class="rules">
-      <div><b>WhatsApp oficial da Meta</b><p>Cloud API, modo Coexistência. O número continua o seu, no seu celular. Nenhuma conexão paralela fora da Meta.</p></div>
-      <div><b>Não fala de saúde</b><p>Sem diagnóstico, sem orientação de tratamento, sem prontuário. Sintoma ou urgência vai na hora para a equipe; urgência é orientada a ligar 192.</p></div>
-      <div><b>IA como apoio</b><p>A IA faz a conta e aponta. Quem decide é o médico, como pede a Resolução CFM 2.454/2026.</p></div>
-      <div><b>LGPD</b><p>A Praxys trata os dados como operadora, com contrato de tratamento de dados (DPA). Dado de paciente fica no sistema do consultório, com servidores no Brasil, e só passa pelos serviços necessários ao atendimento (WhatsApp e IA), sob contrato de tratamento de dados.</p></div>
-      <div><b>Consentimento</b><p>Mensagem fora da conversa só em modelo oficial e com consentimento. Quem recusou não é recontatado.</p></div>
-      <div><b>Cada consultório é diferente</b><p>Cada funcionário passa por uma entrevista de instalação que testa cada fonte e diz o que falta. Não é “baixar e rodar”.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="implantacao" class="white">
-  <div class="wrap">
-    <p class="eyebrow">Como funciona a implantação</p>
-    <h2 style="max-width:20ch">Você não instala nada. <em class="s">A Praxys implanta com você.</em></h2>
-    <ol class="steps">
-      <li><b>Demonstração</b><p>Uma conversa pelo WhatsApp ou vídeo. Você vê o sistema com dados de exemplo.</p></li>
-      <li><b>Escopo por escrito</b><p>O que entra no seu consultório, as integrações e o valor, antes de qualquer pagamento.</p></li>
-      <li><b>Implantação</b><p>A equipe liga o WhatsApp oficial, a agenda e as fontes. Prazo estimado de até 15 dias úteis.</p></li>
-      <li><b>Secretária treinada</b><p>Ligar, desligar, assumir conversa. Treinamento curto.</p></li>
-      <li><b>Liberação</b><p>O implantador confere tudo funcionando no seu consultório. Só então a mensalidade começa a contar.</p></li>
-    </ol>
-    <div class="facts"><span>7 dias para desistir, contados do aceite, com devolução de tudo</span><span>Sem fidelidade e sem multa</span><span>Suporte pelo WhatsApp em dias úteis</span></div>
-  </div>
-</section>
-
-<section id="perguntas">
-  <div class="wrap">
-    <p class="eyebrow">Perguntas frequentes · antes de contratar qualquer IA</p>
-    <h2 style="max-width:22ch">Faça estas 7 perguntas. <em class="s">A nós também.</em></h2>
-    <div class="q7">
-      <div>
-        <details open><summary><span>01</span>O WhatsApp é oficial da Meta?</summary><p>Sim. Cloud API oficial, no modo Coexistência.</p></details>
-        <details><summary><span>02</span>O número continua sendo o meu?</summary><p>Sim. O número é do consultório e continua no seu celular.</p></details>
-        <details><summary><span>03</span>Se eu desistir, recebo o dinheiro de volta?</summary><p>Sim. Em até 7 dias corridos do aceite do contrato, devolução integral de tudo o que foi pago. Depois desse prazo, a implantação remunera o trabalho técnico já feito, e a assinatura pode ser cancelada a qualquer momento, sem multa, valendo no fim do ciclo.</p></details>
-        <details><summary><span>04</span>Quanto custa o ano inteiro, com tudo?</summary><p>Depende da implantação do seu consultório. Você recebe o valor por escrito na demonstração, antes de qualquer pagamento, incluindo a tarifa da Meta, que é do consultório.</p></details>
-      </div>
-      <div>
-        <details><summary><span>05</span>Quando a IA errar, quem ajusta e em quanto tempo?</summary><p>A equipe da Praxys, pelo suporte no WhatsApp. Enquanto isso, a secretária desliga o automático e assume a conversa.</p></details>
-        <details><summary><span>06</span>Como eu cancelo?</summary><p>Pelo WhatsApp ou e-mail, sem multa e sem fidelidade. O cancelamento vale no fim do ciclo mensal.</p></details>
-        <details><summary><span>07</span>Onde ficam os dados dos meus pacientes?</summary><p>O prontuário continua no sistema que você já usa. A Praxys trata só o necessário, como operadora, com contrato de tratamento de dados (DPA).</p></details>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="quem-faz" class="white">
-  <div class="wrap founder">
-    <img src="assets/jorge-retrato.jpg" alt="Jorge Ferreira, médico e fundador da Praxys" loading="lazy" width="1400" height="1094">
-    <div>
-      <p class="eyebrow">Quem faz</p>
-      <h2>Eu não sou de tecnologia. <em class="s">Eu sou dono de consultório.</em></h2>
-      <p class="lead" style="margin-top:22px">Criei o Praxys Assistant porque a dor era minha, não porque vi uma oportunidade de mercado. Foram cerca de 700 horas de validação, teste e reteste, fora do horário do consultório. Tudo roda primeiro no meu consultório, antes de chegar ao seu.</p>
-      <p style="margin-top:24px;font-weight:600"><span class="nw">Jorge Ferreira · fundador da Praxys ·</span> <span class="nw">médico, usa o sistema no próprio consultório</span></p>
-      <p class="muted">Professor universitário desde 2015 · Nova Iguaçu, RJ</p>
-    </div>
-  </div>
-</section>
-<section class="dark final">
-  <div class="wrap">
-    <div>
-      <h2>Veja o sistema funcionando <em class="s">antes de decidir.</em></h2>
-      <p class="lead" style="margin-top:20px">Uma conversa com o Jorge ou com a equipe da Praxys, com dados de exemplo. Sem compromisso.</p>
-    </div>
-    <div><a class="btn wa" href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20%28site%2Fhome-final%29" data-codigo="home-final" data-track="demo_click" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>Agendar demonstração no WhatsApp</a><p class="note">WhatsApp oficial da Praxys · (21) 99942-6534</p><p class="note sig-final"><span class="nw">Jorge Ferreira · fundador da Praxys ·</span> <span class="nw">médico, usa o sistema no próprio consultório</span></p></div>
-  </div>
-</section>
-
+<section class="s"><div class="wrap narrow">
+<div class="s-head rv"><p class="eyebrow">Perguntas</p><h2>O essencial sobre a Praxys.</h2></div>
+<div class="faq">
+<details><summary>O que é a Praxys?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Um ecossistema de gestão de carreira médica com três frentes: o Praxys Assistant, sistema de gestão do consultório com IA no WhatsApp oficial; o Praxys Hub, estúdio de gravação, espaço de treinamento e sala clínica em Nova Iguaçu, RJ; e o Praxys Cursos, com cursos gravados e aulas práticas.</p></div></details>
+<details><summary>A Praxys atende pacientes?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Não. A Praxys não atende pacientes e não participa da decisão clínica. No Praxys Assistant, o agendamento é feito em nome do consultório, que decide a agenda.</p></div></details>
+<details><summary>O Praxys Assistant substitui o prontuário?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Não. O prontuário continua no sistema que o consultório já usa.</p></div></details>
+<details><summary>Onde fica o Praxys Hub?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>Em Nova Iguaçu, RJ. O endereço completo vai na confirmação da reserva.</p></div></details>
+<details><summary>Quem pode usar o Hub?<span class="mais" aria-hidden="true"></span></summary><div class="resp"><p>O estúdio e o espaço de treinamento recebem profissionais da área da saúde e do meio acadêmico, mesmo sem registro em conselho. A sala clínica é só para médico com CRM ativo.</p></div></details>
+</div>
+</div></section>
 </main>
-<footer>
-  <div class="wrap">
-    <div class="cols">
-      <div><a class="logo" href=""><img src="assets/logo-branco.svg" alt="Praxys" width="113" height="24"></a><p>Praxys Assistant: sistema de gestão do consultório, feito por médico.</p></div>
-      <div><h5>Praxys Assistant</h5><ul><li><a href="assistant/">O sistema por dentro</a></li><li><a href="sistema/">O sistema em 1 minuto</a></li><li><a href="#funcionarios">Funcionários de IA</a></li><li><a href="#seguranca">Segurança e LGPD</a></li><li><a href="#implantacao">Implantação</a></li><li><a href="#perguntas">Perguntas frequentes</a></li></ul></div>
-      <div><h5>Também da Praxys</h5><ul><li><a href="https://www.praxys.med.br/med.html">Praxys Hub · espaço para médicos em Nova Iguaçu</a></li><li><a href="ai/">Praxys AI · curso de IA para médicos</a></li><li><a href="#quem-faz">Quem somos</a></li></ul></div>
-      <div><h5>Contato</h5><ul><li><a href="mailto:contato@praxys.med.br">contato@praxys.med.br</a></li><li>WhatsApp (21) 99942-6534</li><li><a href="https://www.instagram.com/praxys.med/" rel="noopener">@praxys.med</a></li></ul></div>
-    </div>
-    <div class="base"><span>J.F.S Medicina Ltda · CNPJ 28.366.807/0001-61</span><span>A Praxys não atende pacientes.</span><a href="termos/">Termos de uso</a><a href="privacidade/">Privacidade</a><a href="dpa/">DPA</a><button type="button" class="cookie-link" data-cookies>Cookies</button></div>
-  </div>
-</footer>
-<div class="mcta"><a class="btn wa" href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Praxys%20Assistant.%20%28site%2Fhome-barra%29" data-codigo="home-barra" data-track="demo_click" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>Agendar demonstração no WhatsApp</a></div>
-<div class="cookies" id="cookies" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
-  <p><b>Cookies.</b> Usamos cookies necessários para o site funcionar. Com a sua permissão, usamos também cookies do Google Analytics e da Meta para medir visitas e anúncios. Você escolhe. <a href="privacidade/">Política de privacidade</a></p>
-  <div class="cookies-bt"><button type="button" data-consent="aceito">Aceitar</button><button type="button" data-consent="necessarios">Só os necessários</button></div>
+<footer class="ft">
+<div class="wrap">
+<div class="cols">
+<div class="marca"><img src="assets/eco/logo-praxys-branco.svg" alt="Praxys" width="132" height="32" loading="lazy"><p>Gestão de carreira médica, de médico para médico. Ensino · Prática · Cuidado.</p></div>
+<div><h2>Assistant</h2><ul><li><a href="assistant/">Praxys Assistant</a></li><li><a href="assistant/por-dentro/">O sistema por dentro</a></li><li><a href="video/">O sistema em 1 minuto</a></li><li><a href="diagnostico.html">Diagnóstico do consultório</a></li></ul></div>
+<div><h2>Hub</h2><ul><li><a href="hub/">Praxys Hub</a></li><li><a href="hub/#usos">Estúdio e gravação</a></li><li><a href="hub/#reservar">Como reservar</a></li></ul></div>
+<div><h2>Cursos</h2><ul><li><a href="cursos/">Praxys Cursos</a></li><li><a href="ai/">Praxys AI</a></li><li><a href="aula/">Aula aberta gravada</a></li></ul></div>
+<div><h2>Contato e legal</h2><ul><li><a href="https://wa.me/5521999426534?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Praxys.%20%28site/rodape%29">WhatsApp (21) 99942-6534</a></li><li><a href="mailto:contato@praxys.med.br">contato@praxys.med.br</a></li><li><a href="https://www.instagram.com/praxys.med/">Instagram @praxys.med</a></li><li><a href="privacidade/">Política de privacidade</a></li><li><a href="termos.html">Termos de uso</a></li><li><button type="button" class="pxck-link" data-ck-abre>Cookies</button></li></ul></div>
 </div>
+<div class="wordmark" aria-hidden="true"></div>
+<div class="legal"><p>J.F.S Medicina Ltda · CNPJ 28.366.807/0001-61 · Nova Iguaçu, RJ. A Praxys não atende pacientes.</p><p>© 2026 Praxys</p></div>
+</div>
+</footer>
+<script src="assets/eco/eco.js?v=2711" defer></script>
 </body>
 </html>

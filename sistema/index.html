@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<meta name="robots" content="noindex,nofollow">
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <title>O sistema da Praxys, por dentro · Praxys</title>
-  <meta name="description" content="O sistema da Praxys, por dentro. 1 minuto, em telas reais com nomes fictícios."/>
+  <title>O sistema de gestão do consultório médico, por dentro · Praxys</title>
+  <meta name="description" content="O sistema de gestão do consultório médico, por dentro. Para médico com consultório ou clínica própria. 1 minuto, em telas reais com nomes fictícios."/>
   <meta property="og:type" content="video.other"/>
   <meta property="og:url" content="https://www.praxys.med.br/sistema/"/>
-  <meta property="og:title" content="O sistema da Praxys, por dentro"/>
-  <meta property="og:description" content="1 minuto, em telas reais com nomes fictícios."/>
+  <meta property="og:title" content="O sistema de gestão do consultório médico, por dentro"/>
+  <meta property="og:description" content="Para médico com consultório ou clínica própria. 1 minuto, em telas reais com nomes fictícios."/>
   <meta property="og:image" content="https://www.praxys.med.br/sistema/PDS_pagina_poster.jpg"/>
   <!-- Página do link da DM (palavras AGENDA e LUCRO no Instagram): fora do Google e do sitemap -->
   <meta name="robots" content="noindex,follow"/>
@@ -20,8 +21,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"/>
   <link rel="stylesheet" href="../praxys-site.css?v=20260911"/>
 
-  <!-- GA4 + Pixel do Meta + origem (UTM): o mesmo script do site inteiro -->
-  <script src="../praxys-tracking.js?v=20260921"></script>
+  <!-- Origem (UTM) + GA4 + Pixel do Meta: o mesmo script do site inteiro.
+       data-consent="1": GA4 e Pixel só depois de "Aceitar" no aviso de cookies (24/10, t_2ea52b04). -->
+  <script src="../praxys-tracking.js?v=20261108" data-consent="1"></script>
 
   <style>
     /* Quem chega aqui tocou no link da DM do Instagram: a página nasce para o celular.
@@ -36,12 +38,26 @@
     .sub{margin:0 0 18px;font-size:1rem;line-height:1.45;opacity:.85;}
     .tela{position:relative;width:100%;aspect-ratio:9/16;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35);}
     .tela video{display:block;width:100%;height:100%;object-fit:contain;background:#000;}
-    .btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;width:100%;box-sizing:border-box;padding:17px 18px;border-radius:10px;background:#fff;color:#0D1B3E;font-family:var(--sans);font-weight:700;font-size:1.05rem;text-decoration:none;}
+    .btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 16px;width:100%;box-sizing:border-box;padding:17px 18px;border-radius:10px;background:#fff;color:#0D1B3E;font-family:var(--sans);font-weight:700;font-size:1.05rem;text-decoration:none;}
     .btn-wa svg{width:22px;height:22px;flex:none;}
     .btn-wa:active{transform:translateY(1px);}
     .assina{margin:16px 0 0;font-size:.9rem;line-height:1.5;opacity:.8;text-align:center;}
     .assina span{white-space:nowrap;}
+    .ck-link{background:none;border:0;padding:0;margin:10px auto 0;display:block;color:#fff;opacity:.55;font:inherit;font-size:.8rem;text-decoration:underline;cursor:pointer;}
+    /* Aviso de cookies: dois botões iguais (regra 2 do Jurídico) */
+    .btn-wa-2{margin:18px 0 0;}
+    /* Aviso de cookies em barra baixa e fina (28/10, t_fc0439d0): não cobre o botão do WhatsApp da 1ª tela.
+       Dois botões do mesmo tamanho (regra 2 do Jurídico). */
+    .ck{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;color:#0D1B3E;border-top:1px solid rgba(13,27,62,.15);box-shadow:0 -6px 18px rgba(0,0,0,.25);padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-family:var(--sans);font-size:.78rem;line-height:1.35;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;justify-content:center;}
+    .ck[hidden]{display:none;}
+    .ck p{margin:0;flex:1 1 230px;max-width:560px;}
+    .ck a{color:#0D1B3E;font-weight:600;}
+    .ck .longo{display:none;}
+    .ck-bt{display:flex;gap:6px;flex:1 1 230px;max-width:320px;}
+    .ck-bt button{flex:1;min-height:34px;border-radius:999px;border:1.5px solid #0D1B3E;background:#fff;color:#0D1B3E;font:600 .8rem var(--sans);cursor:pointer;}
+    body.ck-on .sis{padding-bottom:120px;}
     @media (min-width:760px){
+      .ck .curto{display:none;} .ck .longo{display:inline;}
       .sis{padding:36px 0 40px;}
       h1{font-size:1.9rem;text-align:center;}
       .sub{text-align:center;}
@@ -59,20 +75,50 @@
   </div>
 
   <div class="sis-meio">
-    <h1>O sistema da Praxys, por dentro</h1>
-    <p class="sub">1 minuto, em telas reais com nomes fictícios.</p>
+    <h1>O sistema de gestão do consultório médico, por dentro</h1>
+    <p class="sub">Para médico com consultório ou clínica própria. 1 minuto, em telas reais com nomes fictícios.</p>
+    <a id="wa" class="btn-wa" data-track="sistema_whatsapp" href="https://wa.me/5521999426534?text=Vi%20o%20v%C3%ADdeo%20do%20sistema%20e%20quero%20saber%20como%20funciona%20no%20meu%20consult%C3%B3rio" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+      Falar com a equipe no WhatsApp
+    </a>
     <div class="tela">
       <video id="v" controls playsinline preload="metadata" poster="PDS_pagina_poster.jpg">
         <source src="PDS_pagina.mp4?v=2410" type="video/mp4"/>
       </video>
     </div>
-    <a id="wa" class="btn-wa" data-track="sistema_whatsapp" href="https://wa.me/5521999426534?text=Vi%20o%20v%C3%ADdeo%20do%20sistema%20e%20quero%20saber%20como%20funciona%20no%20meu%20consult%C3%B3rio" target="_blank" rel="noopener">
+    <a id="wa2" class="btn-wa btn-wa-2" data-track="sistema_whatsapp" href="https://wa.me/5521999426534?text=Vi%20o%20v%C3%ADdeo%20do%20sistema%20e%20quero%20saber%20como%20funciona%20no%20meu%20consult%C3%B3rio" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
       Falar com a equipe no WhatsApp
     </a>
     <p class="assina"><span>Jorge Ferreira · fundador da Praxys ·</span> <span>médico, usa o sistema no próprio consultório</span></p>
+    <button type="button" class="ck-link" id="ck-abre">Cookies</button>
   </div>
 </main>
+
+<div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
+  <p><span class="curto">Usamos cookies necessários e, se você permitir, cookies para medir visitas e mostrar anúncios da Praxys a quem visitou o site (Google e Meta).</span><span class="longo"><b>Cookies.</b> Usamos cookies necessários para o site funcionar. Com a sua permissão, usamos também cookies do Google Analytics e da Meta para medir visitas e mostrar anúncios da Praxys a quem visitou o site. Você escolhe.</span> <a href="../privacidade/">Saiba mais</a></p>
+  <div class="ck-bt"><button type="button" data-ck="aceito">Aceitar</button><button type="button" data-ck="necessarios">Só os necessários</button></div>
+</div>
+<script>
+(function(){
+  // Aviso de cookies (Jurídico, 05_AVISO_DE_COOKIES): GA4 e Pixel só depois de "Aceitar".
+  // A escolha fica em praxys_consent (mesma chave do site novo), por 12 meses.
+  var box=document.getElementById('ck'), c=null;
+  try{ c=JSON.parse(localStorage.getItem('praxys_consent')||'null'); }catch(_){}
+  var valida=c && c.v===1 && Date.now()-c.quando<365*864e5;
+  function mostra(s){ box.hidden=!s; document.body.classList.toggle('ck-on',!!s); }
+  if(!valida) mostra(true);
+  document.querySelectorAll('[data-ck]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var e=b.getAttribute('data-ck');
+      try{ localStorage.setItem('praxys_consent',JSON.stringify({v:1,escolha:e,quando:Date.now()})); }catch(_){}
+      mostra(false);
+      if(e==='aceito' && window.praxysLigaMedicao) window.praxysLigaMedicao();
+    });
+  });
+  document.getElementById('ck-abre').addEventListener('click',function(){ mostra(true); });
+})();
+</script>
 
 <script>
 (function(){
@@ -85,7 +131,9 @@
   if(!/^[A-Za-z]{2,20}$/.test(palavra)) palavra='';
   palavra=palavra.toUpperCase();
   var frase='Vi o vídeo do sistema'+(palavra?' ('+palavra+')':'')+' e quero saber como funciona no meu consultório';
-  document.getElementById('wa').href='https://wa.me/5521999426534?text='+encodeURIComponent(frase);
+  var hrefWa='https://wa.me/5521999426534?text='+encodeURIComponent(frase);
+  document.getElementById('wa').href=hrefWa;
+  document.getElementById('wa2').href=hrefWa;
 
   // Origem: os links da DM já trazem utm_medium=dm, e o praxys-tracking.js grava como veio.
   // Se algum link chegar do Instagram sem utm_medium, o script completaria com "pago":

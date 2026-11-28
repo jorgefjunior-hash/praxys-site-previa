@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Pronto. 14 de outubro, 20h · Praxys</title>
+  <meta name="robots" content="noindex,nofollow"/>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"/>
+  <link rel="stylesheet" href="../praxys-site.css?v=20260911"/>
+  <script src="../praxys-tracking.js?v=20261108" data-consent="1"></script>
+  <script>
+    /* Esta página só abre depois de um lead registrado: é a conversão. Vira "Lead" no Meta e evento no GA4. */
+    window.addEventListener("load", function(){ try{ praxysTrack("aula_lead", {lead:1}); }catch(_){} });
+    /* 15/10: qualificação. Só a opção 1 (médico com consultório/clínica) dispara "MedicoQualificado" no Pixel;
+       2 e 3 disparam "LeadForaDoPerfil" para o Tráfego EXCLUIR do remarketing de venda. */
+    window.addEventListener("load", function(){
+      try{
+        var p=new URLSearchParams(location.search).get('p'); if(!p){ try{ p=sessionStorage.getItem('praxys_perfil'); }catch(_){} }
+        if(typeof fbq!=='function') return;
+        if(p==='1'){ fbq('trackCustom','MedicoQualificado',{content_name:'aula_lead',perfil:'medico_consultorio'}); try{ gtag('event','medico_qualificado'); }catch(_){} }
+        else if(p==='2'||p==='3'){ fbq('trackCustom','LeadForaDoPerfil',{content_name:'aula_lead',perfil:(p==='2'?'medico_sem_consultorio':'nao_medico')}); }
+      }catch(_){}
+    });
+  </script>
+  <style>
+    html,body{background:var(--navy);color:#fff;}
+    .ok{min-height:100svh;display:flex;flex-direction:column;padding:26px 22px 40px;max-width:34rem;margin:0 auto;}
+    .top{display:flex;align-items:center;gap:10px;}
+    .top svg{width:26px;height:22px;color:#fff;}
+    .top .nome{font-weight:700;letter-spacing:.22em;font-size:.95rem;}
+    .selo{width:58px;height:58px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;margin:40px 0 18px;}
+    .selo svg{width:28px;height:28px;color:#fff;}
+    h1{font-family:var(--sans);font-weight:800;font-size:2rem;line-height:1.08;letter-spacing:-.02em;margin:0;}
+    .p{font-size:1rem;line-height:1.55;opacity:.88;margin:16px 0 0;}
+    .p b{font-weight:600;}
+    .quando{margin:26px 0 8px;font-weight:800;font-size:1.3rem;}
+    .link-aula{display:block;margin-top:12px;padding:16px;border-radius:10px;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:1.15rem;text-align:center;text-decoration:none;word-break:break-all;}
+    .cal{display:grid;gap:10px;margin-top:14px;}
+    .cal .btn{justify-content:center;padding:16px;font-size:1rem;}
+    .cal .btn svg{width:18px;height:18px;}
+    .zap{margin-top:28px;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;}
+    .zap p{margin:0 0 12px;font-size:.92rem;line-height:1.5;opacity:.88;}
+    .zap .btn{width:100%;justify-content:center;box-sizing:border-box;}
+    .agenda-topo{margin-top:22px;padding:18px;border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid var(--teal);}
+    .agenda-topo .gl{font-family:var(--sans);font-weight:800;font-size:1.3rem;line-height:1.25;margin:0 0 4px;}
+    .agenda-topo .gs{font-size:.92rem;opacity:.8;margin:0 0 14px;line-height:1.45;}
+    .agenda-topo .cal{margin-top:0;}
+    .agenda-topo .cal .btn{font-size:1.08rem;padding:18px;font-weight:700;}
+    .fim{margin-top:auto;padding-top:34px;font-size:.82rem;line-height:1.6;opacity:.66;}
+    /* 14/10: faixa automática pelo horário de Brasília (antes de 19h30 não aparece) */
+    .faixa-ao-vivo{display:none;position:sticky;top:0;z-index:50;background:#e0312b;color:#fff;padding:12px 16px;text-align:center;font-family:var(--sans);box-shadow:0 2px 10px rgba(0,0,0,.25);}
+    .faixa-ao-vivo.on{display:block;}
+    .faixa-ao-vivo .ft{font-weight:800;font-size:1.05rem;letter-spacing:.01em;display:block;margin-bottom:8px;}
+    .faixa-ao-vivo .ft i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#fff;margin-right:8px;vertical-align:1px;animation:pisca 1.2s infinite;}
+    .faixa-ao-vivo a{display:block;background:#fff;color:#c4211b;font-weight:800;font-size:1.05rem;text-decoration:none;padding:13px;border-radius:8px;max-width:26rem;margin:0 auto;}
+    .faixa-ao-vivo.grav{background:var(--teal);}
+    .faixa-ao-vivo.grav a{color:var(--navy);}
+    .faixa-ao-vivo.grav .ft i{display:none;}
+    @keyframes pisca{50%{opacity:.25}}
+  </style>
+</head>
+<body>
+<div class="faixa-ao-vivo" id="faixa"><span class="ft" id="faixa-t"><i></i>Começou: assista agora</span><a id="faixa-a" href="https://www.youtube.com/live/ucfbPc83sIo" target="_blank" rel="noopener" data-track="aula_faixa_ao_vivo">Assistir ao vivo no YouTube</a></div>
+<div class="ok">
+  <div class="top">
+    <svg viewBox="6 13 73 61" aria-hidden="true"><path d="M 8 66 L 34 66 L 64 30" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="miter"/><polygon points="76.8,14.6 72.5,37 55.5,23" fill="currentColor"/></svg>
+    <span class="nome">PRAXYS</span>
+  </div>
+
+  <div class="selo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+
+  <h1>Pronto<span id="nome"></span>.</h1>
+  <div class="agenda-topo" id="agenda">
+    <p class="gl">Guarde este link: a aula começa às 20h.</p>
+    <a class="link-aula" style="margin:6px 0 10px;font-size:1rem;padding:14px 10px;word-break:normal;white-space:nowrap" href="https://www.youtube.com/live/ucfbPc83sIo" target="_blank" rel="noopener" data-track="aula_link_topo">youtube.com/live/ucfbPc83sIo</a>
+    <p class="gs">Quarta, 14 de outubro, horário de Brasília. Salve na agenda: o link vai junto e o aviso toca 30 minutos antes.</p>
+    <div class="cal">
+      <a class="btn btn-white" id="gcal" target="_blank" rel="noopener" data-track="aula_cal_google"
+         href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Aula%20Praxys%3A%2022%20funcion%C3%A1rios%20de%20IA%20no%20consult%C3%B3rio%20%28ao%20vivo%29&amp;dates=20261014T230000Z/20261015T003000Z&amp;details=Aula%20ao%20vivo%20e%20gratuita%20da%20Praxys%2C%20online.%0A%0ALINK%20DA%20AULA%3A%20https%3A//www.youtube.com/live/ucfbPc83sIo%0A%0AAbra%20o%20link%205%20minutos%20antes.%20Perguntas%20pelo%20chat%20ao%20vivo.%20A%20grava%C3%A7%C3%A3o%20fica%20no%20mesmo%20link.%0Ahttps%3A//www.praxys.med.br/aula/&amp;location=https%3A//www.youtube.com/live/ucfbPc83sIo&amp;ctz=America/Sao_Paulo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+        Salvar no Google Agenda
+      </a>
+      <a class="btn btn-outline" style="border-color:#fff;color:#fff" id="ics" data-track="aula_cal_apple" href="aula-14out.ics" download="aula-praxys-14-out.ics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+        Salvar no Apple Calendário (iPhone)
+      </a>
+    </div>
+  </div>
+  <p class="p" id="como">Você recebe o link no seu <b>WhatsApp</b> de novo no dia. Mas ele já é seu:</p>
+  <a class="link-aula" href="https://www.youtube.com/live/ucfbPc83sIo" target="_blank" rel="noopener">youtube.com/live/ucfbPc83sIo</a>
+  <p class="p" style="margin-top:10px;font-size:.9rem;opacity:.75">Salva no calendário acima que ele vai junto. Abre 5 minutos antes; perguntas pelo chat ao vivo. Quem não puder assistir na hora: a gravação fica no mesmo link.</p>
+
+  <div class="quando">14 de outubro · quarta · 20h</div>
+  <p class="p" style="margin-top:0;opacity:.75;font-size:.92rem">Cerca de 1h30 · gratuita</p>
+  <p class="p" id="onde" style="font-size:.92rem"><b>Online:</b> pelo link acima, de qualquer lugar.</p>
+
+
+  <div class="agenda-topo" id="fora" hidden style="border-color:rgba(255,255,255,.35)">
+    <p class="gs" style="margin:0;opacity:.9">Obrigado pelo interesse! Esta aula foi pensada para quem atende em consultório ou clínica própria, mas o conteúdo é seu do mesmo jeito: o link está logo acima.</p>
+  </div>
+
+  <div class="zap" id="zap">
+    <p id="zap-txt">Quer o link também no WhatsApp, para não perder? Manda um oi. A resposta automática devolve o link na hora.</p>
+    <a class="btn btn-primary" id="wa" target="_blank" rel="noopener" href="https://wa.me/5521999426534?text=Quero%20o%20link%20da%20aula%20de%2014%2F10">Abrir WhatsApp</a>
+  </div>
+
+  <p class="fim">
+    Você vai receber <b>dois lembretes no dia 14</b>: de manhã e meia hora antes. Só isso.
+    Sem grupo, sem comunidade, sem mensagem depois.<br><br>
+    Praxys · Ensino · Prática · Cuidado
+  </p>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), c=q.get('c')||'whatsapp';
+  var temZap=c.indexOf('whatsapp')>=0, temMail=c.indexOf('email')>=0;
+  if(temZap){
+    // quem escolheu WhatsApp precisa MANDAR a mensagem: é o toque dela que abre a conversa
+    // (e não custa nada). O bloco sobe para logo abaixo do "Pronto".
+    var zap=document.getElementById('zap'); var alvo=document.getElementById('como');
+    alvo.parentNode.insertBefore(zap, alvo);
+    zap.style.marginTop='18px'; zap.style.borderColor='var(--teal)';
+    document.getElementById('zap-txt').innerHTML='<b>Último passo:</b> toque abaixo e envie a mensagem que já vai escrita. A resposta chega no seu WhatsApp com o link, e o número fica salvo para os lembretes do dia 14.';
+    document.getElementById('como').innerHTML=(temMail?'Também mandei tudo para o seu <b>e-mail</b>. ':'')+'E o link já é seu:';
+  }
+  try{ var n=sessionStorage.getItem('praxys_nome'); if(n){ document.getElementById('nome').textContent=', '+n.split(' ')[0]; } }catch(_){}
+  try{ var pf=q.get('p')||sessionStorage.getItem('praxys_perfil'); if(pf==='2'||pf==='3'){ var fo=document.getElementById('fora'); fo.hidden=false; var ag=document.getElementById('agenda'); ag.parentNode.insertBefore(fo, ag.nextSibling); } }catch(_){}
+  if(temMail && !temZap){
+    document.getElementById('como').innerHTML='Você recebe o link no seu <b>e-mail</b> de novo no dia (olha o spam se não aparecer). Mas ele já é seu:';
+  }
+  try{
+    // iPhone/iPad (inclusive o navegador do WhatsApp): webcal:// por toque abre o Calendário (padrão testado 11/10)
+    if(/iPhone|iPad|iPod/i.test(navigator.userAgent)){ var ic=document.getElementById('ics'); ic.removeAttribute('download'); ic.href='webcal://'+location.host+location.pathname.replace(/[^\/]*$/,'')+'aula-14out.ics'; }
+  }catch(_){}
+  try{
+    var n2=sessionStorage.getItem('praxys_nome')||'';
+    var wa=document.getElementById('wa');
+    wa.href='https://wa.me/5521999426534?text='+encodeURIComponent('Quero o link da aula de 14/10'+(n2?', '+n2:''));
+  }catch(_){}
+})();
+</script>
+<script>
+(function(){
+  // Faixa do topo: muda sozinha pelo horário de Brasília (compara em UTC; não depende do fuso do celular).
+  var INI=Date.parse('2026-10-14T19:30:00-03:00'), FIM=Date.parse('2026-10-14T22:30:00-03:00');
+  var t=Date.now(); try{ var s=new URLSearchParams(location.search).get('simular'); if(s) t=Date.parse(s+'-03:00'); }catch(_){}
+  if(!(t>=INI)) return;
+  var f=document.getElementById('faixa'); if(!f) return;
+  if(t>=FIM){ f.className='faixa-ao-vivo grav on'; document.getElementById('faixa-t').textContent='A aula já aconteceu'; var a=document.getElementById('faixa-a'); a.textContent='Assistir à gravação'; a.setAttribute('data-track','aula_faixa_gravacao'); }
+  else { f.className='faixa-ao-vivo on'; }
+})();
+</script>
+</body>
+</html>

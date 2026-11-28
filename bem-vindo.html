@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Bem-vindo ao Praxys Assistant</title>
+  <meta name="robots" content="noindex"/>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap"/>
+  <link rel="stylesheet" href="praxys-site.css?v=20260911"/>
+  <script src="praxys-tracking.js?v=20261108" data-consent="1"></script>
+  <script>
+    /* O Asaas manda o médico para cá depois do pagamento aprovado. É a conversão de
+       venda: Purchase no Meta, evento no GA4. Se alguém abrir sem pagar, só vê a página. */
+    window.addEventListener("load", function(){
+      try { praxysTrack("assinou_assistant"); } catch (_) {}
+      try { praxysAoMedir(function(){ if (typeof fbq === "function") fbq("track", "Purchase", {value: 697, currency: "BRL", content_name: "Praxys Assistant"}); }); } catch (_) {}
+    });
+  </script>
+  <style>
+    html,body{background:var(--navy);color:#fff;}
+    .ok{min-height:100svh;display:flex;flex-direction:column;padding:26px 22px 40px;max-width:34rem;margin:0 auto;}
+    .top{display:flex;align-items:center;gap:10px;}
+    .top svg{width:26px;height:22px;color:#fff;}
+    .top .nome{font-weight:700;letter-spacing:.22em;font-size:.95rem;}
+    .selo{width:58px;height:58px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;margin:40px 0 18px;}
+    .selo svg{width:28px;height:28px;color:#fff;}
+    h1{font-family:var(--sans);font-weight:800;font-size:2rem;line-height:1.08;letter-spacing:-.02em;margin:0;}
+    .p{font-size:1rem;line-height:1.55;opacity:.88;margin:16px 0 0;}
+    .p b{font-weight:600;}
+    .passos{margin-top:24px;display:grid;gap:12px;}
+    .passo{display:flex;gap:12px;align-items:flex-start;}
+    .passo .n{width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;flex:none;}
+    .passo .t{font-size:.95rem;line-height:1.5;}
+    .zap{margin-top:28px;}
+    .zap .btn{width:100%;justify-content:center;box-sizing:border-box;}
+    .fim{margin-top:auto;padding-top:34px;font-size:.82rem;line-height:1.6;opacity:.66;}
+  </style>
+</head>
+<body>
+<div class="ok">
+  <div class="top">
+    <svg viewBox="6 13 73 61" aria-hidden="true"><path d="M 8 66 L 34 66 L 64 30" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="miter"/><polygon points="76.8,14.6 72.5,37 55.5,23" fill="currentColor"/></svg>
+    <span class="nome">PRAXYS</span>
+  </div>
+
+  <div class="selo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+
+  <h1>Bem-vindo ao Praxys Assistant.</h1>
+  <p class="p">Sua assinatura do <b>Praxys Assistant</b> está confirmada. A partir daqui é comigo e com o Davi, que cuida da tecnologia.</p>
+
+  <div class="passos">
+    <div class="passo"><div class="n">1</div><div class="t"><b>Em até 1 dia útil</b> eu te chamo no WhatsApp que você deixou no pagamento para marcar a implantação.</div></div>
+    <div class="passo"><div class="n">2</div><div class="t">Na implantação, ligamos o seu WhatsApp, o seu sistema de agenda e o gerente. Você não instala nada.</div></div>
+    <div class="passo"><div class="n">3</div><div class="t">Em 60 dias você recebe o relatório: quantas consultas o seu marketing pagou, em reais.</div></div>
+  </div>
+
+  <div class="zap">
+    <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5521999426534?text=Acabei%20de%20assinar%20o%20Praxys%20Assistant">Falar comigo agora no WhatsApp</a>
+  </div>
+
+  <p class="fim">Praxys · Ensino · Prática · Cuidado<br>Dúvida sobre a cobrança: contato@praxys.med.br</p>
+</div>
+</body>
+</html>
