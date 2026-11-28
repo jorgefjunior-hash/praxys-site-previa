@@ -66,6 +66,7 @@ section.s + section.s{border-top:1px solid var(--line)}
 .nav a:hover::after,.nav a[aria-current=page]::after{transform:scaleX(1)}
 .nav .btn{min-height:44px;padding:0 20px;margin-left:10px;font-size:.92rem}
 .nav .btn::after{display:none}
+.nav a.btn,.nav a.btn:hover{color:var(--paper)}
 .tg{width:48px;height:48px;border:1px solid var(--line);background:var(--white);border-radius:50%;display:inline-grid;place-items:center;cursor:pointer;color:var(--navy);padding:0}
 .tg span,.tg span::before{display:block;width:18px;height:1.5px;background:currentColor;position:relative;transition:transform var(--dur-base) var(--ease)}
 .tg span::before{content:"";position:absolute;top:6px}
