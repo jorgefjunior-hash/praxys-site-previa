@@ -346,7 +346,7 @@ a.uso:hover .onde .seta{transform:translateX(4px)}
 @media (min-width:720px){.equipe{grid-template-columns:1fr 1fr}}
 .pessoa{display:flex;gap:18px;align-items:flex-start}
 .pessoa .foto{flex:0 0 auto;width:112px;height:112px;border-radius:50%;overflow:hidden;background:var(--mist);display:flex;align-items:center;justify-content:center;color:var(--ink);font-size:.7rem;text-align:center;line-height:1.25;padding:10px}
-.pessoa .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.pessoa .foto img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:51% 30%;transform:scale(1.9);transform-origin:51% 30%}
 .pessoa b{display:block;font-size:1.05rem;margin-bottom:4px}
 .pessoa p{margin:0;color:var(--ink);font-size:.98rem;line-height:1.5}
 .cond{display:grid;gap:16px;grid-template-columns:1fr;margin-top:8px}
