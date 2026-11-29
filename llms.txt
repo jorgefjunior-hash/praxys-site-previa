@@ -4,8 +4,9 @@
 
 ## Frentes
 - [Praxys Assistant](https://www.praxys.med.br/assistant/): sistema de gestão do consultório médico com IA. Atendimento 24h no WhatsApp Business oficial da Meta, Kanban de leads, origem do paciente, confirmação de consulta e um gerente de IA que responde com os números do consultório. Para médicos donos de consultório. Não substitui o prontuário.
-- [O sistema por dentro](https://www.praxys.med.br/assistant/por-dentro/): o que cada função faz e do que depende.
-- [Praxys Hub](https://www.praxys.med.br/hub/): estúdio de gravação, set de consultório, espaço de treinamento e sala clínica em Nova Iguaçu, RJ, por hora, turno ou horário fixo. Estúdio para profissionais da saúde e do meio acadêmico; sala clínica só para médico com CRM ativo.
+- [O Gerente](https://www.praxys.med.br/assistant/gerente/): painel e perguntas com os números do consultório, com fonte e data.
+- [Atendimento e agenda](https://www.praxys.med.br/assistant/atendimento/) · [Segurança e LGPD](https://www.praxys.med.br/assistant/seguranca/) · [Implantação](https://www.praxys.med.br/assistant/implantacao/)
+- [Praxys Hub](https://www.praxys.med.br/hub/): estúdio de gravação, set de consultório, espaço de treinamento e sala clínica em Nova Iguaçu, RJ, por hora, turno ou horário fixo. Estúdio para profissionais da saúde e do meio acadêmico; sala clínica só para médico com CRM ativo. Páginas: [sala clínica](https://www.praxys.med.br/hub/sala-clinica/), [conteúdo para redes](https://www.praxys.med.br/hub/conteudo/), [podcast](https://www.praxys.med.br/hub/podcast/), [gravar curso e aula](https://www.praxys.med.br/hub/gravar-curso/), [cursos presenciais](https://www.praxys.med.br/hub/cursos-presenciais/).
 - [Praxys Cursos](https://www.praxys.med.br/cursos/): cursos gravados e aulas práticas. O primeiro é o [Praxys AI](https://www.praxys.med.br/ai/), curso de IA para médicos.
 - [Aula aberta gravada](https://www.praxys.med.br/aula/): 22 funcionários de IA no consultório.
 

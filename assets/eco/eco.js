@@ -12,6 +12,9 @@
     p.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
     if(window.matchMedia)matchMedia('(min-width:900px)').addEventListener('change',function(m){if(m.matches)set(false)});
   }
+  // subnavegação: deixa a página atual à vista no celular
+  var sa=d.querySelector('.sub a[aria-current=page]');
+  if(sa){var sw=sa.parentNode;sw.scrollLeft=Math.max(0,sa.offsetLeft-sw.clientWidth/2+sa.clientWidth/2)}
   // borda do cabeçalho ao rolar
   var hd=d.querySelector('.hd');
   var onScroll=function(){if(hd)hd.classList.toggle('rolou',window.scrollY>8)};
