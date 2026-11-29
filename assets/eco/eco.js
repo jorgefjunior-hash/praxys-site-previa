@@ -31,6 +31,31 @@
     var tick=false,upd=function(){var r=ex.getBoundingClientRect(),h=window.innerHeight;var t=Math.min(1,Math.max(0,(h-r.top)/(h*0.9)));ex.style.setProperty('--cx',(6-6*t).toFixed(2)+'%');tick=false};
     window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
   }else if(ex){ex.style.setProperty('--cx','0%')}
+  if(reduz)root.classList.add('rm');
+  // rolagem: um só laço por quadro para palco e pilha
+  var palcos=[].slice.call(d.querySelectorAll('.palco .tela')),folhas=[].slice.call(d.querySelectorAll('.folha'));
+  // folha mais alta que a tela não gruda (senão o fim dela fica escondido sob a próxima)
+  var mede=function(){folhas.forEach(function(f){var topo=parseFloat(getComputedStyle(f).top)||0;f.classList.remove('solta');if(f.offsetHeight>window.innerHeight-topo-8)f.classList.add('solta')})};
+  mede();window.addEventListener('resize',mede);
+  if(!reduz&&(palcos.length||folhas.length)){
+    var pend=false,quadro=function(){
+      var h=window.innerHeight;
+      palcos.forEach(function(el){var r=el.getBoundingClientRect();var t=Math.min(1,Math.max(0,(h-r.top)/(h*0.75)));el.style.setProperty('--t',t.toFixed(3))});
+      folhas.forEach(function(f,i){var prox=folhas[i+1];if(!prox||prox.parentNode!==f.parentNode||f.classList.contains('solta')){f.style.setProperty('--s','1');return}
+        var a=f.getBoundingClientRect().top,b=prox.getBoundingClientRect().top;var dist=Math.max(0,b-a);var k=1-Math.min(1,dist/(h*0.8));f.style.setProperty('--s',(1-k*0.06).toFixed(4))});
+      pend=false};
+    window.addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(quadro)}},{passive:true});
+    window.addEventListener('resize',quadro);quadro();
+  }
+  // história do Gerente: a tela troca conforme o passo que está no meio da tela
+  var hs=d.querySelector('.historia');
+  if(hs&&!reduz&&'IntersectionObserver' in window){
+    var ims=hs.querySelectorAll('.hist-imgs img'),pts=hs.querySelectorAll('.hist-pontos span'),hps=hs.querySelectorAll('.hp');
+    ims.forEach(function(im){im.loading='eager'});
+    var ativa=function(i){[ims,pts,hps].forEach(function(l){l.forEach(function(el,j){el.classList.toggle('on',j===i)})})};
+    var ho=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ativa(+e.target.dataset.i)})},{rootMargin:'-45% 0px -45% 0px'});
+    hps.forEach(function(el){ho.observe(el)});
+  }
   // WhatsApp: acrescenta ao código "(site/<página>)" a origem guardada (mesma chave e regra do site.js)
   try{
     var o=JSON.parse(localStorage.getItem('praxys_origem')||'null'),orig='';
