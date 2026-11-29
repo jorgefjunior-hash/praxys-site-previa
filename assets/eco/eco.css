@@ -338,3 +338,4 @@ a.uso:hover .onde .seta{transform:translateX(4px)}
 .prox .seta{grid-column:2;grid-row:1/3;transition:transform var(--dur-fast) var(--ease)}
 .prox:hover{border-color:var(--navy)}
 .prox:hover .seta{transform:translateX(4px)}
+.js .expande figcaption{left:calc(var(--cx,6%) + 16px)}
