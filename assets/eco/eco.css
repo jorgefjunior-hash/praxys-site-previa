@@ -81,7 +81,9 @@ section.s + section.s{border-top:1px solid var(--line)}
 .pn ul a small{grid-column:2;color:var(--ink);font-size:.95rem}
 .pn ul a .num{grid-row:1;align-self:center;font-size:.9rem}
 .pn .btn{width:100%;margin-top:24px}
-@media (min-width:900px){.nav{display:flex}.tg,.pn{display:none}}
+.mob{display:flex;align-items:center;gap:10px}
+.imm{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--navy);color:var(--paper);font-size:.9rem;font-weight:600;text-decoration:none}
+@media (min-width:900px){.nav{display:flex}.tg,.pn,.mob{display:none}}
 
 /* Hero */
 .hero{padding:clamp(3.5rem,8vw,7.5rem) 0 clamp(3rem,6vw,5.5rem)}
@@ -440,3 +442,6 @@ a.uso:hover .onde .seta{transform:translateX(4px)}
 @media (max-width:999px){.js:not(.rm) .hp{opacity:1}}
 .hp .num{color:var(--lilac-text)}.js:not(.rm) .hp{opacity:.6}
 .js:not(.rm) .hp,.js:not(.rm) .hp.on{opacity:1}@media (min-width:1000px){.js:not(.rm) .hp{padding-left:28px;border-left:2px solid var(--line);transition:border-color var(--dur-base) var(--ease)}.js:not(.rm) .hp.on{border-left-color:var(--navy)}}
+
+.cond figure{margin:0 0 14px;width:96px;height:96px;border-radius:50%;overflow:hidden;background:var(--mist)}
+.cond figure img{width:100%;height:100%;object-fit:cover;display:block}
