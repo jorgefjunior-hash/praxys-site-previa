@@ -56,6 +56,15 @@
     var ho=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ativa(+e.target.dataset.i)})},{rootMargin:'-45% 0px -45% 0px'});
     hps.forEach(function(el){ho.observe(el)});
   }
+  // imersão: tela do topo endireita ao rolar; jornada acende passo a passo
+  var tl=d.querySelector('.im-tela'),ps=d.querySelector('.im-passos');
+  if(tl&&!reduz){var tk=false,ut=function(){tl.style.setProperty('--t',Math.max(0,1-window.scrollY/420).toFixed(3));tk=false};window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(ut)}},{passive:true});ut()}
+  if(ps&&!reduz&&'IntersectionObserver' in window){
+    var pp=[].slice.call(ps.querySelectorAll('.im-passo')),pk=false,up=function(){var r=ps.getBoundingClientRect(),h=window.innerHeight;ps.style.setProperty('--p',Math.min(1,Math.max(0,(h*0.6-r.top)/r.height)).toFixed(3));pk=false};
+    window.addEventListener('scroll',function(){if(!pk){pk=true;requestAnimationFrame(up)}},{passive:true});up();
+    var po=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{rootMargin:'0px 0px -35% 0px'});
+    pp.forEach(function(el){po.observe(el)});
+  }
   // WhatsApp: acrescenta ao código "(site/<página>)" a origem guardada (mesma chave e regra do site.js)
   try{
     var o=JSON.parse(localStorage.getItem('praxys_origem')||'null'),orig='';
