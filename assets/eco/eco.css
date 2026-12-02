@@ -617,3 +617,19 @@ body .midia-card.som .midia-v .som-btn{top:12px;bottom:auto;left:12px}
 
 /* 02/12 (20): quadro do vídeo nunca fica branco enquanto carrega */
 .midia-v{background:linear-gradient(160deg,#16295a,#0d1c3d)}
+
+/* 02/12 (21): topo do estilo A em azul-marinho, texto branco, vídeo à direita */
+.hero.split.escuro{background:linear-gradient(180deg,#0d1c3d 0%,#16295a 100%);color:#fff}
+.hero.split.escuro h1,.hero.split.escuro .lead,.hero.split.escuro p{color:#fff}
+.hero.split.escuro .lead{color:#e8edf8}
+.hero.split.escuro .eyebrow{color:#c9c4ff}
+.hero.split.escuro .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55);background:transparent}
+.hero.split.escuro .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero.split.escuro .midia-card figcaption,.hero.split.escuro figcaption{color:#e8edf8}
+.hero.split.escuro figcaption a{color:#fff}
+.hero.split.escuro .midia.um-v .midia-v{box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.14)}
+
+.hero.split.escuro .acoes .btn:not(.ghost){background:#fff;color:#0d1c3d}
+.hero.split.escuro .acoes .btn:not(.ghost):hover{background:#e8edf8}
+.hero.split.escuro .acoes .btn:not(.ghost) svg{fill:#0d1c3d}
+.hero.split.escuro a:focus-visible{outline:3px solid #c9c4ff;outline-offset:3px}
