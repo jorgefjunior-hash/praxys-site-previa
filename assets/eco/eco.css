@@ -553,3 +553,6 @@ body.im section.s{padding:clamp(2.8rem,2rem + 4vw,5.2rem) 0}
 .hero-media.retrato img{object-position:50% 50%}
 
 .midia.ator .vid-btn{top:auto;bottom:12px}
+
+@media (min-width:900px){.midia.dois.ator{grid-template-columns:1fr 1fr;max-width:820px}}
+.midia.ator .midia-card video{width:100%;height:auto}
