@@ -589,3 +589,28 @@ body.im section.s{padding:clamp(2.8rem,2rem + 4vw,5.2rem) 0}
 
 @media (min-width:900px){.faixa-video .midia.um-v.larg{max-width:1040px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.faixa-video .midia.um-v.larg .midia-card+.midia-card{margin-top:0}}
 .hero.split .midia.um-v.larg{max-width:480px}
+
+/* 02/12 (19): vídeos de curso do mesmo tamanho, moldura 4:5, sem vazio ao lado */
+.grade-uni{display:grid;gap:clamp(16px,2vw,28px);grid-template-columns:1fr;align-items:stretch}
+@media (min-width:900px){.grade-uni{grid-template-columns:1fr 1fr 1fr;max-width:1180px}}
+.grade-uni .gu-txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(8px,2vw,28px) 0}
+.grade-uni .gu-txt h3{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.15;margin:6px 0 12px}
+.grade-uni .gu-txt p{margin:0 0 14px;line-height:1.55}
+.gu-lista{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:10px}
+.gu-lista li{padding-left:22px;position:relative;line-height:1.4}
+.gu-lista li:before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--lilac,#a9a1ff)}
+.grade-uni .midia-card{margin:0;display:flex;flex-direction:column}
+.grade-uni .midia-v,.midia.um-v .midia-v,.rv.ensino .midia-v{aspect-ratio:4/5}
+.grade-uni .midia-v video,.midia.um-v .midia-v video,.rv.ensino .midia-v video{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.midia.um-v{max-width:440px}.midia.um-v.larg{max-width:440px}
+
+/* 02/12 (19b): aviso legal sempre inteiro; botão para baixo nos vídeos com ator; 4:5 sem cortar a cena */
+.ator .vid-btn,.grade-uni .vid-btn,.midia.um-v .vid-btn{top:auto;bottom:12px;right:12px}
+.grade-uni.ator .midia-v video{object-position:50% 30%}
+.midia.um-v .midia-v video{object-position:50% 55%}
+.rv.ensino{max-width:none}.rv.ensino .midia-card{max-width:440px}
+@media (min-width:900px){.quem{align-items:center}}
+
+/* 02/12 (19c): especificidade para o botão ir para baixo */
+body .midia-card .midia-v .vid-btn{top:auto;bottom:12px;right:12px;left:auto}
+body .midia-card.som .midia-v .som-btn{top:12px;bottom:auto;left:12px}
