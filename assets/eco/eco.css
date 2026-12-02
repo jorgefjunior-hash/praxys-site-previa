@@ -633,3 +633,7 @@ body .midia-card.som .midia-v .som-btn{top:12px;bottom:auto;left:12px}
 .hero.split.escuro .acoes .btn:not(.ghost):hover{background:#e8edf8}
 .hero.split.escuro .acoes .btn:not(.ghost) svg{fill:#0d1c3d}
 .hero.split.escuro a:focus-visible{outline:3px solid #c9c4ff;outline-offset:3px}
+
+/* 02/12 (24): vídeos com ator mostram o aviso inteiro: moldura mostra o alto do vídeo (9:16 dentro de 4:5) */
+.midia.um-v.ator .midia-v video,.grade-uni.ator .midia-v video{object-position:50% 0%}
+.midia.um-v.ator .midia-v,.grade-uni.ator .midia-v{aspect-ratio:9/12.4}
