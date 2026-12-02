@@ -614,3 +614,6 @@ body.im section.s{padding:clamp(2.8rem,2rem + 4vw,5.2rem) 0}
 /* 02/12 (19c): especificidade para o botão ir para baixo */
 body .midia-card .midia-v .vid-btn{top:auto;bottom:12px;right:12px;left:auto}
 body .midia-card.som .midia-v .som-btn{top:12px;bottom:auto;left:12px}
+
+/* 02/12 (20): quadro do vídeo nunca fica branco enquanto carrega */
+.midia-v{background:linear-gradient(160deg,#16295a,#0d1c3d)}
