@@ -529,3 +529,17 @@ a.uso:hover .onde .seta{transform:translateX(4px)}
 body.im section.s{padding:clamp(2.8rem,2rem + 4vw,5.2rem) 0}
 .im-lista{margin:0;padding-left:1.1rem}.im-lista li{margin:0 0 10px;color:var(--ink)}
 @media(min-width:900px){.im-con{align-content:start}}
+
+/* 01/12: vídeos sem áudio */
+.midia{display:grid;gap:clamp(14px,2vw,24px);grid-template-columns:1fr;align-items:start;margin-top:8px}
+@media (min-width:900px){.midia.tres{grid-template-columns:1.25fr 1fr 1fr}}
+.midia.um{max-width:960px}
+.midia.meio{max-width:640px}
+.midia-card{margin:0}
+.midia-v{position:relative;border-radius:var(--r-lg,18px);overflow:hidden;background:var(--mist)}
+.midia-v video{display:block;width:100%;height:auto}
+.vid-btn{position:absolute;right:12px;top:12px;min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--navy);background:rgba(251,250,247,.94);color:var(--navy);font:inherit;font-weight:600;font-size:.9rem;cursor:pointer}
+.vid-btn:hover{background:var(--white)}
+.vid-btn:focus-visible{outline:3px solid var(--lilac);outline-offset:2px}
+.midia-card figcaption{margin-top:10px;font-size:.9rem;line-height:1.45;color:var(--ink)}
+.midia-card figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
