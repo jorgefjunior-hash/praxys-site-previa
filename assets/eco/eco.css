@@ -551,3 +551,5 @@ body.im section.s{padding:clamp(2.8rem,2rem + 4vw,5.2rem) 0}
 
 .hero-media.retrato{aspect-ratio:4/3.4;max-width:760px}
 .hero-media.retrato img{object-position:50% 50%}
+
+.midia.ator .vid-btn{top:auto;bottom:12px}
