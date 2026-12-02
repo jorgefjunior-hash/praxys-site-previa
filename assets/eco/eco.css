@@ -584,3 +584,8 @@ body.im section.s{padding:clamp(2.8rem,2rem + 4vw,5.2rem) 0}
 .rv.ensino{max-width:420px}
 
 .midia.um-v.larg{max-width:560px}
+
+.midia.um-v.larg .midia-card+.midia-card{margin-top:18px}
+
+@media (min-width:900px){.faixa-video .midia.um-v.larg{max-width:1040px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.faixa-video .midia.um-v.larg .midia-card+.midia-card{margin-top:0}}
+.hero.split .midia.um-v.larg{max-width:480px}
