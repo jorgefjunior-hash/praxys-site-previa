@@ -637,3 +637,12 @@ body .midia-card.som .midia-v .som-btn{top:12px;bottom:auto;left:12px}
 /* 02/12 (24): vídeos com ator mostram o aviso inteiro: moldura mostra o alto do vídeo (9:16 dentro de 4:5) */
 .midia.um-v.ator .midia-v video,.grade-uni.ator .midia-v video{object-position:50% 0%}
 .midia.um-v.ator .midia-v,.grade-uni.ator .midia-v{aspect-ratio:9/12.4}
+
+/* 02/12 (29): /cursos/ com 2 cartões, sem espaço vazio à direita */
+@media (min-width:900px){.frentes{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}}
+
+/* 02/12 (29b): grade de 2 cartões centralizada */
+@media (min-width:900px){.frentes{margin-left:auto;margin-right:auto}}
+
+/* 02/12 (29c): 2 cartões preenchem a largura do conteúdo, alinhados ao título */
+@media (min-width:900px){.frentes{max-width:none;margin-left:0;margin-right:0}}

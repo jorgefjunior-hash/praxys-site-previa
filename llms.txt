@@ -8,7 +8,6 @@
 - [Atendimento e agenda](https://www.praxys.med.br/assistant/atendimento/) · [Segurança e LGPD](https://www.praxys.med.br/assistant/seguranca/) · [Implantação](https://www.praxys.med.br/assistant/implantacao/)
 - [Praxys Hub](https://www.praxys.med.br/hub/): estúdio de gravação, espaço de treinamento e sala clínica para aulas práticas e treinamentos, em Nova Iguaçu, RJ, por hora ou turno. Para profissionais da saúde e do meio acadêmico. O Hub não aluga sala para atendimento particular; paciente modelo só dentro de curso dado no Hub, conduzido por profissional habilitado com registro ativo. Páginas: [sala clínica](https://www.praxys.med.br/hub/sala-clinica/), [conteúdo para redes](https://www.praxys.med.br/hub/conteudo/), [podcast](https://www.praxys.med.br/hub/podcast/), [gravar curso e aula](https://www.praxys.med.br/hub/gravar-curso/), [cursos presenciais](https://www.praxys.med.br/hub/cursos-presenciais/).
 - [Praxys Cursos](https://www.praxys.med.br/cursos/): cursos gravados e aulas práticas. O primeiro é o [Praxys AI](https://www.praxys.med.br/ai/), curso de IA para médicos.
-- [Aula aberta gravada](https://www.praxys.med.br/aula/): 22 funcionários de IA no consultório.
 
 ## Contato
 - WhatsApp oficial: +55 21 99942-6534
